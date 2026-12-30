@@ -556,16 +556,16 @@ Sileodepiction: https://axs66.github.io/pro/sileodepiction/floating-view/js.json
 
 Package: com.muse.islandglow
 Architecture: iphoneos-arm64e
-Version: 1.0.69
+Version: 1.0.70
 Maintainer: Muse
 Installed-Size: 572
 Depends: mobilesubstrate, preferenceloader, firmware (>= 17.0)
-Filename: debs/com.muse.islandglow_1.0.69_iphoneos-arm64e.deb
-Size: 58876
-MD5sum: 464409a85b778b1f385fbc4d9a370fa1
-SHA1: 00cf5735a39ed70625ceeeb1030cbda370963625
-SHA256: 74e5d7d305548b9a54a68dc5406254eeeb4cbbb8aa2b0aedde336d157dbd8637
-SHA512: 8e2fa715f19ac66eb8954919551265b04d5602374c5ef9b5b059f892372b9dd42353ca29036c0baa59d44fe449cf55f9ad16aadcf7dc187fc76381a51ee467df
+Filename: debs/com.muse.islandglow_1.0.70_iphoneos-arm64e.deb
+Size: 59206
+MD5sum: aa56b107612a867b916e7b45ea98ffe2
+SHA1: 8ea9333995af3a283ceb30603a3b9f5ec9f77fd0
+SHA256: 64a4381fe1d58cc35efcf0e6a86f6f90b44b5cf329545315f1855756f2056b74
+SHA512: 233d3ff641bad05a58913154a433801f2b0b973821d6e449d18f02072da501e44bb0625e2aa43ed7c1f2c5d70b95fc6f525fddba9d21a4e4946c5c132fb38c84
 Section: 插件
 Description: 灵动岛发光描边，单色和流光溢彩，带光晕扩散调节。15PM专用，Ai制作有问题自己研究
 Name: 呼吸岛
