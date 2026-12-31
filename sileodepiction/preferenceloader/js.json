@@ -1,7 +1,6 @@
 {
  "minVersion": "0.1",
  "class": "DepictionTabView",
- "headerImage": "https://meus666.github.io/repo/sileodepiction/preferenceloader/settings.svg",
  "tintColor": "#7c5cff",
  "tabs": [
   {
@@ -30,22 +29,6 @@
      "useSpacing": true
     },
     {
-     "class": "DepictionSubheaderView",
-     "title": "设置页",
-     "useBoldText": true
-    },
-    {
-     "class": "DepictionScreenshotsView",
-     "itemCornerRadius": 16,
-     "itemSize": "{270,160}",
-     "screenshots": [
-      {
-       "url": "https://meus666.github.io/repo/sileodepiction/preferenceloader/settings.svg",
-       "accessibilityText": "PreferenceLoader 设置页"
-      }
-     ]
-    },
-    {
      "class": "DepictionMarkdownView",
      "markdown": "安装后在 设置 中查看各插件。",
      "useSpacing": true
@@ -71,7 +54,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Muse 源 · https://meus666.github.io/repo/",
+     "markdown": "Muse 源 · https://moerxin.github.io/repo/",
      "useSpacing": true
     }
    ]
