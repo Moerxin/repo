@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # CI 生成 binary deb（GitHub connector 只能推文本，deb 以 base64 嵌入）
-import base64, hashlib, os
+import base64, hashlib, os, urllib.request
 DEBS={
  'com.muse.ccpower_1.0.12_iphoneos-arm64e.deb': ('2e6bb4f9bc51b07b44a74a1821917273efac22cf02f13ecdb6e5a737960fb19e',
   'ITxhcmNoPgpkZWJpYW4tYmluYXJ5ICAgMTc5ODc0NzE1MSAgMCAgICAgMCAgICAgMTAwNjQ0ICA0ICAgICAgICAgYAoyLjAKY29u'
@@ -537,6 +537,11 @@ DEBS={
   'xWA8+XCBcE8LxsbLKAo='
  ),
 }
+
+# 大包不 base64 嵌入，CI 从原源下载并校验 SHA256 后放入 debs/（CI 会提交进仓库）
+REMOTE={
+ 'com.niceios.nicebarx17-roothide_1.0.0.7-3_iphoneos-arm64e.deb': ('f0bf170d958597f4c805a9e99ba1d8b18ec33a9ddce7b550795713d52d082aa8','https://repo.niceios.com/nicedbpath/1199.deb'),
+}
 root=os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","debs")
 os.makedirs(root,exist_ok=True)
 for name,(sha,b64) in DEBS.items():
@@ -545,3 +550,11 @@ for name,(sha,b64) in DEBS.items():
     p=os.path.join(root,name)
     if not os.path.exists(p) or hashlib.sha256(open(p,"rb").read()).hexdigest()!=sha:
         open(p,"wb").write(data); print("wrote",name)
+
+for name,(sha,url) in REMOTE.items():
+    p=os.path.join(root,name)
+    if os.path.exists(p) and hashlib.sha256(open(p,"rb").read()).hexdigest()==sha:
+        continue
+    data=urllib.request.urlopen(url,timeout=120).read()
+    assert hashlib.sha256(data).hexdigest()==sha, name
+    open(p,"wb").write(data); print("downloaded",name)

@@ -113,5 +113,8 @@
   },
   "pkg:com.muse.ccpower": {
     "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-muse-ccpower/js.json?v=3"
+  },
+  "pkg:com.niceios.nicebarx17-roothide": {
+    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-niceios-nicebarx17-roothide/js.json?v=3"
   }
 }
