@@ -518,16 +518,16 @@ Author: Muse
 
 Package: com.muse.speedanim
 Architecture: iphoneos-arm64e
-Version: 1.3.4
+Version: 1.5.0
 Maintainer: Muse
-Installed-Size: 228
+Installed-Size: 360
 Depends: mobilesubstrate, preferenceloader, firmware (>= 17.0)
-Filename: debs/com.muse.speedanim_1.3.4_iphoneos-arm64e.deb
-Size: 68288
-MD5sum: 890e47772c6d364aaeeb1632db18801d
-SHA1: 6d883a3809ea60a8c3ba3bd456f7a7931294a3d0
-SHA256: c94c7f1879e0fc0f1315ca21f6a3741c54f5532d5411693942130c537d48813d
-SHA512: e6601fbeb24f8be1310d8cc8f4a974faddb36fee30e0b94cf158b88d9753be945fca29e7b2a96526fe9a8e757a89821abde5fbeaa95bcb14a61cae095e58fc15
+Filename: debs/com.muse.speedanim_1.5.0_iphoneos-arm64e.deb
+Size: 202790
+MD5sum: 6c774ab2d4bcab7e867bca7480e04066
+SHA1: 7ab03133cf3f55824dea91322e7ed04b08860a3e
+SHA256: 88c517a74d85d5ffca12f5ec7c5f3c0a6c0c4bff8d4ab5e9cc46916c900ed35b
+SHA512: a302b0ceac86f29fa8c99ade88dc013a1aa41050a2dd1517a23cf0dd83fe0bc37b1708bdae5a5ca5e7e7d17f70bec633b8f5d946a77a4d5b02c9e8eed6370ca1
 Section: 插件
 Description: 系统动画加速，程序/应用内/文件夹/屏幕分组调节。Ai制作有问题自己研究
 Name: 动画加速
