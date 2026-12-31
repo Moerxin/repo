@@ -1,8 +1,4 @@
 {
-  "cum.mo.hidevpn_1.1_iphoneos-arm64e.deb": {
-    "name": "Hidevpn",
-    "desc": ""
-  },
   "systembox_1.0-3-1_无根.deb": {
     "name": "systembox",
     "desc": ""
@@ -70,9 +66,6 @@
   "pkg:com.jontelang.snapper3": {
     "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-jontelang-snapper3/js.json?v=3"
   },
-  "pkg:com.axs.duostatus": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-axs-duostatus/js.json?v=3"
-  },
   "pkg:com.Axs.floating-view": {
     "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-axs-floating-view/js.json?v=3"
   },
@@ -99,9 +92,6 @@
   },
   "pkg:com.yourepo.axs.screencore": {
     "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-yourepo-axs-screencore/js.json?v=3"
-  },
-  "pkg:cum.wkk.hidevpn": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/cum-wkk-hidevpn/js.json?v=3"
   },
   "pkg:eg.anubistweaks.translux": {
     "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/eg-anubistweaks-translux/js.json?v=3"
