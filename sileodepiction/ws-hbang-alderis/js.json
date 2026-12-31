@@ -1,0 +1,80 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "headerImage": "https://meus666.github.io/repo/sileodepiction/ws-hbang-alderis/settings.svg",
+ "tintColor": "#7c5cff",
+ "tabs": [
+  {
+   "tabname": "详情",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "Alderis",
+     "useBoldText": true,
+     "useBottomMargin": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "取色器支持库，为插件设置页提供颜色选择。",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "功能",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 颜色选择器\n- 供其他插件调用",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "设置页",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionScreenshotsView",
+     "itemCornerRadius": 16,
+     "itemSize": "{270,160}",
+     "screenshots": [
+      {
+       "url": "https://meus666.github.io/repo/sileodepiction/ws-hbang-alderis/settings.svg",
+       "accessibilityText": "Alderis 设置页"
+      }
+     ]
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "无独立设置页。",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "版本",
+     "text": "1.2.3-8+debug"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "作者",
+     "text": "HASHBANG Productions <support@hbang.ws>"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "架构",
+     "text": "iphoneos-arm64e"
+    },
+    {
+     "class": "DepictionSpacerView",
+     "spacing": 8
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Muse 源 · https://meus666.github.io/repo/",
+     "useSpacing": true
+    }
+   ]
+  }
+ ]
+}

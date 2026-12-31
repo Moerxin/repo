@@ -1,0 +1,80 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "headerImage": "https://meus666.github.io/repo/sileodepiction/com-roothide-patchloader/settings.svg",
+ "tintColor": "#7c5cff",
+ "tabs": [
+  {
+   "tabname": "详情",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "PatchLoader",
+     "useBoldText": true,
+     "useBottomMargin": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "RootHide 动态补丁加载器，roothide 环境基础组件。",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "功能",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 动态补丁加载\n- roothide 基础",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "设置页",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionScreenshotsView",
+     "itemCornerRadius": 16,
+     "itemSize": "{270,160}",
+     "screenshots": [
+      {
+       "url": "https://meus666.github.io/repo/sileodepiction/com-roothide-patchloader/settings.svg",
+       "accessibilityText": "PatchLoader 设置页"
+      }
+     ]
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "无独立设置页。",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "版本",
+     "text": "0.0.8"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "作者",
+     "text": "roothide"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "架构",
+     "text": "iphoneos-arm64e"
+    },
+    {
+     "class": "DepictionSpacerView",
+     "spacing": 8
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Muse 源 · https://meus666.github.io/repo/",
+     "useSpacing": true
+    }
+   ]
+  }
+ ]
+}

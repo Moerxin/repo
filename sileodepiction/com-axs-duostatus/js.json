@@ -1,0 +1,80 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "headerImage": "https://meus666.github.io/repo/sileodepiction/com-axs-duostatus/settings.svg",
+ "tintColor": "#7c5cff",
+ "tabs": [
+  {
+   "tabname": "详情",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "DuoStatus",
+     "useBoldText": true,
+     "useBottomMargin": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "状态栏信号/网络/电量三合一圆环图标。",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "功能",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 圆环状态图标\n- 三合一显示",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "设置页",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionScreenshotsView",
+     "itemCornerRadius": 16,
+     "itemSize": "{270,160}",
+     "screenshots": [
+      {
+       "url": "https://meus666.github.io/repo/sileodepiction/com-axs-duostatus/settings.svg",
+       "accessibilityText": "DuoStatus 设置页"
+      }
+     ]
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "设置 → DuoStatus 调整样式。",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "版本",
+     "text": "5.2.0-119"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "作者",
+     "text": "Axs <qiaozhani000@163.com>"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "架构",
+     "text": "iphoneos-arm64e"
+    },
+    {
+     "class": "DepictionSpacerView",
+     "spacing": 8
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Muse 源 · https://meus666.github.io/repo/",
+     "useSpacing": true
+    }
+   ]
+  }
+ ]
+}

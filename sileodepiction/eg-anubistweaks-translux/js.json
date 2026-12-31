@@ -1,0 +1,80 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "headerImage": "https://meus666.github.io/repo/sileodepiction/eg-anubistweaks-translux/settings.svg",
+ "tintColor": "#7c5cff",
+ "tabs": [
+  {
+   "tabname": "详情",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "TransLux",
+     "useBoldText": true,
+     "useBottomMargin": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "高级翻译集成，支持 OCR 识别翻译。",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "功能",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- OCR 翻译\n- 多语言",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "设置页",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionScreenshotsView",
+     "itemCornerRadius": 16,
+     "itemSize": "{270,160}",
+     "screenshots": [
+      {
+       "url": "https://meus666.github.io/repo/sileodepiction/eg-anubistweaks-translux/settings.svg",
+       "accessibilityText": "TransLux 设置页"
+      }
+     ]
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "设置 → TransLux。",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "版本",
+     "text": "1.6"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "作者",
+     "text": "AnubisTweaks"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "架构",
+     "text": "iphoneos-arm64e"
+    },
+    {
+     "class": "DepictionSpacerView",
+     "spacing": 8
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Muse 源 · https://meus666.github.io/repo/",
+     "useSpacing": true
+    }
+   ]
+  }
+ ]
+}

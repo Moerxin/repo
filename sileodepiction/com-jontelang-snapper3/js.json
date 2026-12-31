@@ -1,0 +1,80 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "headerImage": "https://meus666.github.io/repo/sileodepiction/com-jontelang-snapper3/settings.svg",
+ "tintColor": "#7c5cff",
+ "tabs": [
+  {
+   "tabname": "详情",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "Snapper 3",
+     "useBoldText": true,
+     "useBottomMargin": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "区域截图钉在屏幕上，复制、保存、分享、OCR、扫码。",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "功能",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 区域截图钉屏\n- OCR\n- 二维码识别\n- 截图历史",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "设置页",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionScreenshotsView",
+     "itemCornerRadius": 16,
+     "itemSize": "{270,160}",
+     "screenshots": [
+      {
+       "url": "https://meus666.github.io/repo/sileodepiction/com-jontelang-snapper3/settings.svg",
+       "accessibilityText": "Snapper 3 设置页"
+      }
+     ]
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "设置 → Snapper 3 设置手势。",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "版本",
+     "text": "1.2.1"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "作者",
+     "text": "Jonathan Winger-lang"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "架构",
+     "text": "iphoneos-arm64e"
+    },
+    {
+     "class": "DepictionSpacerView",
+     "spacing": 8
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Muse 源 · https://meus666.github.io/repo/",
+     "useSpacing": true
+    }
+   ]
+  }
+ ]
+}

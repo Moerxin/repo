@@ -6,5 +6,119 @@
   "systembox_1.0-3-1_无根.deb": {
     "name": "systembox",
     "desc": ""
+  },
+  "pkg:com.niceios.nicehelper-roothide": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/com-niceios-nicehelper-roothide/js.json"
+  },
+  "pkg:com.opa334.altlist": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/com-opa334-altlist/js.json"
+  },
+  "pkg:com.opa334.ccsupport": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/com-opa334-ccsupport/js.json"
+  },
+  "pkg:com.opa334.libsandy": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/com-opa334-libsandy/js.json"
+  },
+  "pkg:com.roothide.patchloader": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/com-roothide-patchloader/js.json"
+  },
+  "pkg:dev.theos.orion14": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/dev-theos-orion14/js.json"
+  },
+  "pkg:ellekit": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/ellekit/js.json"
+  },
+  "pkg:preferenceloader": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/preferenceloader/js.json"
+  },
+  "pkg:rootless-compat": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/rootless-compat/js.json"
+  },
+  "pkg:ws.hbang.alderis": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/ws-hbang-alderis/js.json"
+  },
+  "pkg:com.dao.prefnest": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/com-dao-prefnest/js.json"
+  },
+  "pkg:com.dao.sileo": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/com-dao-sileo/js.json"
+  },
+  "pkg:com.dao.youtubereborn": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/com-dao-youtubereborn/js.json"
+  },
+  "pkg:cn.octoforce.copyvault": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/cn-octoforce-copyvault/js.json"
+  },
+  "pkg:cn.octoforce.squidextender": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/cn-octoforce-squidextender/js.json"
+  },
+  "pkg:com.0xkuj.blockwaupdates": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/com-0xkuj-blockwaupdates/js.json"
+  },
+  "pkg:com.axs.keyboardcat": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/com-axs-keyboardcat/js.json"
+  },
+  "pkg:com.axs.snapper3tag": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/com-axs-snapper3tag/js.json"
+  },
+  "pkg:com.axs.zzfilter": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/com-axs-zzfilter/js.json"
+  },
+  "pkg:com.iosdump.appdata": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/com-iosdump-appdata/js.json"
+  },
+  "pkg:com.jontelang.snapper3": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/com-jontelang-snapper3/js.json"
+  },
+  "pkg:com.axs.duostatus": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/com-axs-duostatus/js.json"
+  },
+  "pkg:com.Axs.floating-view": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/com-axs-floating-view/js.json"
+  },
+  "pkg:com.muse.islandglow": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/com-muse-islandglow/js.json"
+  },
+  "pkg:com.muse.speedanim": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/com-muse-speedanim/js.json"
+  },
+  "pkg:com.oakstheawesome.solo": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/com-oakstheawesome-solo/js.json"
+  },
+  "pkg:com.opa334.crane": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/com-opa334-crane/js.json"
+  },
+  "pkg:com.rain.raincontainer": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/com-rain-raincontainer/js.json"
+  },
+  "pkg:com.skypain.ccresprings": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/com-skypain-ccresprings/js.json"
+  },
+  "pkg:com.wrp1002.tvlock": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/com-wrp1002-tvlock/js.json"
+  },
+  "pkg:com.yourepo.axs.screencore": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/com-yourepo-axs-screencore/js.json"
+  },
+  "pkg:cum.wkk.hidevpn": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/cum-wkk-hidevpn/js.json"
+  },
+  "pkg:eg.anubistweaks.translux": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/eg-anubistweaks-translux/js.json"
+  },
+  "pkg:iya.banana.ios27animation": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/iya-banana-ios27animation/js.json"
+  },
+  "pkg:me.lau.atria": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/me-lau-atria/js.json"
+  },
+  "pkg:com.johndie.triggr": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/com-johndie-triggr/js.json"
+  },
+  "pkg:wiki.qaq.umbra.patcher": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/wiki-qaq-umbra-patcher/js.json"
+  },
+  "pkg:wiki.qaq.umbra": {
+    "sileodepiction": "https://meus666.github.io/repo/sileodepiction/wiki-qaq-umbra/js.json"
   }
 }

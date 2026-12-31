@@ -15,7 +15,7 @@ for b in txt.split('\n\n'):
     o=norm.get('pkg:'+pk) if pk else None
     if not o: o=norm.get(key)
     if o:
-        nm=o.get('name') or ''; ds=o.get('desc') or o.get('description') or ''
+        nm=o.get('name') or ''; ds=o.get('desc') or o.get('description') or ''; sd=o.get('sileodepiction') or ''
         # deb 的 Description 是带续行的多行字段，写回去时后续行要缩进一个空格
         ds = '\n '.join([x.strip() for x in ds.splitlines() if x.strip()])
         nl=[]; replaced=False
@@ -40,6 +40,9 @@ for b in txt.split('\n\n'):
             if ds and not any(x.startswith('Description:') for x in ins):
                 ins.append('Description: '+ds)
             nl=ins
+        if sd:
+            nl=[l for l in nl if not l.startswith('Sileodepiction:')]
+            nl.append('Sileodepiction: '+sd)
         m+=1; out.append('\n'.join(nl))
     else: out.append(b)
 open('Packages','w',encoding='utf-8').write('\n\n'.join(out))
