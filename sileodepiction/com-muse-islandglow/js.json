@@ -1,7 +1,7 @@
 {
  "minVersion": "0.1",
  "class": "DepictionTabView",
- "headerImage": "https://moerxin.github.io/repo/sileodepiction/com-muse-islandglow/settings.svg",
+ "headerImage": "https://moerxin.github.io/repo/sileodepiction/com-muse-islandglow/settings.png",
  "tintColor": "#7c5cff",
  "tabs": [
   {
@@ -40,7 +40,7 @@
      "itemSize": "{270,160}",
      "screenshots": [
       {
-       "url": "https://moerxin.github.io/repo/sileodepiction/com-muse-islandglow/settings.svg",
+       "url": "https://moerxin.github.io/repo/sileodepiction/com-muse-islandglow/settings.png",
        "accessibilityText": "呼吸岛 设置页"
       }
      ]

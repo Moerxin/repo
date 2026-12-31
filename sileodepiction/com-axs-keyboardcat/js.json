@@ -1,7 +1,7 @@
 {
  "minVersion": "0.1",
  "class": "DepictionTabView",
- "headerImage": "https://moerxin.github.io/repo/sileodepiction/com-axs-keyboardcat/settings.svg",
+ "headerImage": "https://moerxin.github.io/repo/sileodepiction/com-axs-keyboardcat/settings.png",
  "tintColor": "#7c5cff",
  "tabs": [
   {
@@ -40,7 +40,7 @@
      "itemSize": "{270,160}",
      "screenshots": [
       {
-       "url": "https://moerxin.github.io/repo/sileodepiction/com-axs-keyboardcat/settings.svg",
+       "url": "https://moerxin.github.io/repo/sileodepiction/com-axs-keyboardcat/settings.png",
        "accessibilityText": "KeyboardCat 键盘小猫 设置页"
       }
      ]

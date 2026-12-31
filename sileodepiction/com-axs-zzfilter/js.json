@@ -1,7 +1,7 @@
 {
  "minVersion": "0.1",
  "class": "DepictionTabView",
- "headerImage": "https://moerxin.github.io/repo/sileodepiction/com-axs-zzfilter/settings.svg",
+ "headerImage": "https://moerxin.github.io/repo/sileodepiction/com-axs-zzfilter/settings.png",
  "tintColor": "#7c5cff",
  "tabs": [
   {
@@ -40,7 +40,7 @@
      "itemSize": "{270,160}",
      "screenshots": [
       {
-       "url": "https://moerxin.github.io/repo/sileodepiction/com-axs-zzfilter/settings.svg",
+       "url": "https://moerxin.github.io/repo/sileodepiction/com-axs-zzfilter/settings.png",
        "accessibilityText": "转转筛选助手 设置页"
       }
      ]
