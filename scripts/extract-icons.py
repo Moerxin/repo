@@ -72,7 +72,12 @@ def score(path, size, wh, hinted):
     if any(x in base for x in EXCLUDE):
         return -1
     if wh is None:
-        return -1
+        # 有些插件的 icon@3x.png 实际是 JPEG/WebP 数据，Sileo 能直接显示；
+        # 设置包里明确叫 icon 的就信任它
+        if 'preferencebundles/' in p and base.startswith('icon'):
+            wh = (87, 87)
+        else:
+            return -1
     w, h = wh
     if not (40 <= w <= 1024 and 40 <= h <= 1024):
         return -1
@@ -89,6 +94,8 @@ def score(path, size, wh, hinted):
         s += 35
     if '/applications/' in p or p.startswith('applications/'):
         s += 35
+    if 'application support/' in p and 'button' in base and w >= 256:
+        s += 40  # 如 YouTubeReborn 的大图 logo 按钮
     if 'appicon' in base:
         s += 45
     elif base.startswith('icon'):
@@ -169,6 +176,7 @@ def extract_one(path):
             data = tf.extractfile(m).read()
             wh = png_size(data)
             sc = score(m.name, m.size, wh, hints)
+            if wh is None and sc >= 0: wh = (87, 87)
             cands.append({'path': m.name, 'size': m.size, 'wh': wh, 'score': sc})
             if sc >= 0 and (best is None or sc > best[0]):
                 best = (sc, m.name, data, wh)
