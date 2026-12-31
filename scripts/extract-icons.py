@@ -160,6 +160,7 @@ def extract_one(path):
         ms = tf.getmembers()
         hints = hinted_icons(tf, ms)
         best = None
+        cands = []
         for m in ms:
             if not m.isfile() or not m.name.lower().endswith('.png'):
                 continue
@@ -168,11 +169,12 @@ def extract_one(path):
             data = tf.extractfile(m).read()
             wh = png_size(data)
             sc = score(m.name, m.size, wh, hints)
+            cands.append({'path': m.name, 'size': m.size, 'wh': wh, 'score': sc})
             if sc >= 0 and (best is None or sc > best[0]):
                 best = (sc, m.name, data, wh)
-        if best:
-            return pkg, ctl.get('version', ''), best
-    return pkg, ctl.get('version', ''), None
+        cands.sort(key=lambda x: -x['score'])
+        return pkg, ctl.get('version', ''), best, cands[:12]
+    return pkg, ctl.get('version', ''), None, []
 
 def newer(a, b):
     try:
@@ -197,11 +199,12 @@ def main():
             continue
         if not r:
             continue
-        pkg, ver, best = r
+        pkg, ver, best, cands = r
         if pkg in chosen and not newer(ver, chosen[pkg][0]):
             continue
-        chosen[pkg] = (ver, fn, best)
-    for pkg, (ver, fn, best) in sorted(chosen.items()):
+        chosen[pkg] = (ver, fn, best, cands)
+    manifest['_candidates'] = {pkg: c for pkg, (ver, fn, best, c) in chosen.items() if not best}
+    for pkg, (ver, fn, best, cands) in sorted(chosen.items()):
         if not best:
             print('icon none', pkg)
             continue
