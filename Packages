@@ -544,6 +544,25 @@ Name: 动画加速
 Author: Muse
 SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-muse-speedanim/js.json?v=3
 
+Package: com.niceios.nicebarx17-roothide
+Architecture: iphoneos-arm64e
+Version: 1.0.0.7-3
+Maintainer: niceios
+Installed-Size: 15192
+Depends: mobilesubstrate,com.niceios.nicehelper-roothide(>=6.9),preferenceloader
+Filename: debs/com.niceios.nicebarx17-roothide_1.0.0.7-3_iphoneos-arm64e.deb
+Size: 4327392
+MD5sum: 064a431a54aca27bc3781ef798368ca8
+SHA1: 408aa1373c7b68894b55359b069314452bc11dfc
+SHA256: f0bf170d958597f4c805a9e99ba1d8b18ec33a9ddce7b550795713d52d082aa8
+SHA512: 3f6399c7f32b66a837f2d62fb6c088b3b57492c0dc115372f8304d14a8a386376824285e30fce8a94392a4fc9b07bc47734a08a81634cf9c9f704a6c02061f35
+Section: 插件
+Description: 状态栏插件.
+Name: NiceBarX(iOS17)【Roothide】
+Author: niceios
+Sponsor: niceios
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-niceios-nicebarx17-roothide/js.json?v=3
+
 Package: com.oakstheawesome.solo
 Architecture: iphoneos-arm64e
 Version: 1.0.0
