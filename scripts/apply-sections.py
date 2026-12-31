@@ -86,7 +86,18 @@ for p in pkgs:
 # 输出：包按分类顺序展开，同一包属于多个分类就出现多条
 out=[]; multi=0
 bypkg={}
-for p in pkgs: bypkg.setdefault(p['pkg'],p)
+# 同一包名多个版本时保留最高版本（否则新版会被旧版顶掉进不了索引）
+import subprocess as _sp
+def _ver(b):
+    for l in b.split(NL):
+        if l.startswith('Version:'): return l.split(':',1)[1].strip()
+    return '0'
+def _newer(a,b):
+    try: return _sp.run(['dpkg','--compare-versions',a,'gt',b]).returncode==0
+    except Exception: return a>b
+for p in pkgs:
+    cur=bypkg.get(p['pkg'])
+    if cur is None or _newer(_ver(p['block']),_ver(cur['block'])): bypkg[p['pkg']]=p
 done_names=set()
 emitted=set()   # 已写出的包名，保证每个包只出现一次
 for s in sections:
