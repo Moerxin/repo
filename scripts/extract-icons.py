@@ -104,6 +104,8 @@ def score(path, size, wh, hinted):
         s += 30
     elif 'logo' in base:
         s += 15
+    elif 'application support/' in p and 'button' in base and w >= 256:
+        s += 5
     else:
         # 设置包里无 icon 字样的方形图也可能是插件图标，但优先级低
         if 'preferencebundles/' not in p:
