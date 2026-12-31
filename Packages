@@ -14,7 +14,7 @@ Description: nice插件依赖组件.
 Name: NiceHelper【Roothide】
 Author: niceios
 Sponsor: niceios
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/com-niceios-nicehelper-roothide/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-niceios-nicehelper-roothide/js.json?v=3
 
 Package: com.opa334.altlist
 Architecture: iphoneos-arm64e
@@ -34,7 +34,7 @@ Tag: role::developer
 Name: AltList
 Depiction: https://moreinfo.thebigboss.org/moreinfo/depiction.php?file=altlistDp
 Author: opa334
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/com-opa334-altlist/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-opa334-altlist/js.json?v=3
 
 Package: com.opa334.ccsupport
 Architecture: iphoneos-arm64e
@@ -56,7 +56,7 @@ Description: Support tweak for CC modules!
 Name: CCSupport
 Author: opa334
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ccsupportDp
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/com-opa334-ccsupport/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-opa334-ccsupport/js.json?v=3
 
 Package: com.opa334.libsandy
 Architecture: iphoneos-arm64e
@@ -75,7 +75,7 @@ Tag: role::developer
 Name: libSandy
 Depiction: https://moreinfo.thebigboss.org/moreinfo/depiction.php?file=libsandyDp
 Author: opa334
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/com-opa334-libsandy/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-opa334-libsandy/js.json?v=3
 
 Package: com.roothide.patchloader
 Architecture: iphoneos-arm64e
@@ -93,7 +93,7 @@ Description: RootHide Dynamic Patches Loader
 Tag: role::developer
 Name: PatchLoader
 Author: roothide
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/com-roothide-patchloader/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-roothide-patchloader/js.json?v=3
 
 Package: dev.theos.orion14
 Architecture: iphoneos-arm64e
@@ -113,7 +113,7 @@ Description: Runtime for tweaks built using Orion and Swift
 Tag: role::developer
 Name: Orion (iOS 14-17)
 Author: Theos Team <theos@kabiroberai.com>
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/dev-theos-orion14/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/dev-theos-orion14/js.json?v=3
 
 Package: ellekit
 Architecture: iphoneos-arm64e
@@ -135,7 +135,7 @@ Description: ElleKit tweak injection libraries and loader
 Name: ElleKit
 Author: Evelyn
 Icon: https://ellekit.space/logos/logo.png
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/ellekit/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/ellekit/js.json?v=3
 
 Package: preferenceloader
 Architecture: iphoneos-arm64e
@@ -153,7 +153,7 @@ Section: 依赖
 Description: load preferences in style
 Author: Dhinak G <dhinak@dhinak.net>
 Name: PreferenceLoader
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/preferenceloader/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/preferenceloader/js.json?v=3
 
 Package: rootless-compat
 Architecture: iphoneos-arm64e
@@ -171,7 +171,7 @@ Section: 依赖
 Description: Compat Layer for Rootless Tweaks
 Name: rootless-compat
 Author: roothide
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/rootless-compat/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/rootless-compat/js.json?v=3
 
 Package: ws.hbang.alderis
 Architecture: iphoneos-arm64e
@@ -196,7 +196,7 @@ Depiction: https://chariz.com/get/alderis
 Icon: https://img.chariz.cloud/icon/alderis/icon@3x.png
 Support: https://hashbang.productions/support/
 dev: hbang
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/ws-hbang-alderis/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/ws-hbang-alderis/js.json?v=3
 
 Package: com.dao.prefnest
 Architecture: iphoneos-arm64e
@@ -214,7 +214,7 @@ Section: 插件
 Description: 整理设置首页，集中收纳越狱插件；支持iOS15-26.0.1，特别是iOS18+默认插件入口在设置的通用里，用这个可以归纳到设置顶部/底部。
 Name: PrefNest(RootHide)
 Author: mlgm
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/com-dao-prefnest/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-dao-prefnest/js.json?v=3
 
 Package: com.dao.sileo
 Architecture: iphoneos-arm64e
@@ -232,7 +232,7 @@ Section: 插件
 Description: 刀刀补充汉化，并在插件列表左侧增加架构指示器(arm64e → 绿色、arm64 → 蓝色、arm → 橙色、all → 灰色)，可识别刀刀源内的 RootHidePatcher 中文版，也识别 UmbraPatcher，转换插件一条龙。
 Name: Sileo(RootHide)
 Author: Amy While
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/com-dao-sileo/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-dao-sileo/js.json?v=3
 
 Package: com.dao.youtubereborn
 Architecture: iphoneos-arm64e
@@ -251,7 +251,7 @@ Section: 插件
 Description: YouTube Reborn 中文版，根据开源，刀刀直接编译的中文版。油管高级自定义插件，可去广告、下载、画中画、改布局等。
 Name: YTR 中文版(RootHide)
 Author: Lillie & arichornlover
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/com-dao-youtubereborn/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-dao-youtubereborn/js.json?v=3
 
 Package: cn.octoforce.copyvault
 Architecture: iphoneos-arm64e
@@ -270,8 +270,7 @@ Section: 插件
 Description: 激活码用户或需要激活码的用户安装这个，非激活码用户不要安装！！Do not install if you do not have an activation code!!! Your Copy Vault, Your Pasteboard
 Name: CopyVault(激活码版)
 Author: SquidForce, Backup
-SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.copyvault/depiction.json
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/cn-octoforce-copyvault/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/cn-octoforce-copyvault/js.json?v=3
 
 Package: cn.octoforce.squidextender
 Architecture: iphoneos-arm64e
@@ -291,8 +290,7 @@ Section: 插件
 Description: 激活码用户或需要激活码的用户安装这个，非激活码用户不要安装！！Do not install if you do not have an activation code!!! Extend your keyboard to be more POWERFULL!
 Name: SquidExtender(激活码版)
 Author: SquidForce, Backup
-SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.squidextender/depiction.json
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/cn-octoforce-squidextender/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/cn-octoforce-squidextender/js.json?v=3
 
 Package: com.0xkuj.blockwaupdates
 Architecture: iphoneos-arm64e
@@ -316,7 +314,7 @@ Name: Block WA Updates
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=blockwaupdatesDp
 Sponsor: thebigboss.org <http://thebigboss.org>
 dev: 0xkuj
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/com-0xkuj-blockwaupdates/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-0xkuj-blockwaupdates/js.json?v=3
 
 Package: com.axs.keyboardcat
 Architecture: iphoneos-arm64e
@@ -340,7 +338,7 @@ Description: 在键盘上养只小猫，打字时陪你拍键、跳跃、探头�
 Name: KeyboardCat
 Author: Axs
 Icon: https://axs66.github.io/pro/icon/keyboardcat.png
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/com-axs-keyboardcat/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-axs-keyboardcat/js.json?v=3
 
 Package: com.axs.snapper3tag
 Architecture: iphoneos-arm64e
@@ -400,7 +398,7 @@ Description: Snapper3 功能扩展，目前包含：截图标记 + 长截图 + O
 Name: Snapper3 Expand
 Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/com-axs-snapper3tag/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-axs-snapper3tag/js.json?v=3
 
 Package: com.axs.zzfilter
 Architecture: iphoneos-arm64e
@@ -423,7 +421,7 @@ Description: 转转筛选助手
 Name: ZZFilter
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/zzfilter.png
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/com-axs-zzfilter/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-axs-zzfilter/js.json?v=3
 
 Package: com.iosdump.appdata
 Architecture: iphoneos-arm64e
@@ -443,7 +441,7 @@ Description: 在主屏幕查看应用数据与管理应用
 Name: AppData
 Author: iosdump
 Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/com-iosdump-appdata/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-iosdump-appdata/js.json?v=3
 
 Package: com.jontelang.snapper3
 Architecture: iphoneos-arm64e
@@ -463,7 +461,7 @@ Section: 插件
 Description: Pin screenshots on the screen.
 Name: Snapper 3
 Author: Jonathan Winger-lang
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/com-jontelang-snapper3/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-jontelang-snapper3/js.json?v=3
 
 Package: com.axs.duostatus
 Architecture: iphoneos-arm64e
@@ -489,7 +487,7 @@ Description: 状态栏信号/网络/电量三合一圆环图标。
 Name: DuoStatus
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/duostatus.png
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/com-axs-duostatus/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-axs-duostatus/js.json?v=3
 
 Package: com.Axs.floating-view
 Architecture: iphoneos-arm64e
@@ -514,7 +512,7 @@ Description: 温馨提示:
 Name: Fv分屏破解版
 Author: be-huge
 Icon: https://axs66.github.io/pro/icon/svp.png
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/com-axs-floating-view/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-axs-floating-view/js.json?v=3
 
 Package: com.muse.islandglow
 Architecture: iphoneos-arm64e
@@ -532,7 +530,7 @@ Section: 插件
 Description: 灵动岛发光描边，单色和流光溢彩，带光晕扩散调节。15PM专用，Ai制作有问题自己研究
 Name: 呼吸岛
 Author: Muse
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/com-muse-islandglow/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-muse-islandglow/js.json?v=3
 
 Package: com.muse.speedanim
 Architecture: iphoneos-arm64e
@@ -550,7 +548,7 @@ Section: 插件
 Description: 系统动画加速，程序/应用内/文件夹/屏幕分组调节。Ai制作有问题自己研究
 Name: 动画加速
 Author: Muse
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/com-muse-speedanim/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-muse-speedanim/js.json?v=3
 
 Package: com.oakstheawesome.solo
 Architecture: iphoneos-arm64e
@@ -569,7 +567,7 @@ Section: 插件
 Description: An iPhone Duo inspired UI tweak
 Name: Solo
 Author: OaksTheAwesome
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/com-oakstheawesome-solo/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-oakstheawesome-solo/js.json?v=3
 
 Package: com.opa334.crane
 Architecture: iphoneos-arm64e
@@ -589,7 +587,7 @@ Section: 插件
 Description: Multiple containers for your applications!
 Name: Crane
 Author: opa334
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/com-opa334-crane/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-opa334-crane/js.json?v=3
 
 Package: com.rain.raincontainer
 Architecture: iphoneos-arm64e
@@ -608,7 +606,7 @@ Section: 插件
 Description: 基于 Crane 开发，感谢作者 opa334 编译开发的优秀插件；需安装原版的 Crane 即可生效
 Name: Rain的容器
 Author: Rain
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/com-rain-raincontainer/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-rain-raincontainer/js.json?v=3
 
 Package: com.skypain.ccresprings
 Architecture: iphoneos-arm64e
@@ -629,9 +627,8 @@ Description: 控制中心注销模块
  * 长按打开其他功能选项
 Name: CCRespring 注销模块
 Author: Mr.Zhang
-SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/CCRespring/js.json
 Icon: https://TrollStoreX.Github.io/sileodepiction/CCRespring/icon.png
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/com-skypain-ccresprings/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-skypain-ccresprings/js.json?v=3
 
 Package: com.wrp1002.tvlock
 Architecture: iphoneos-arm64e
@@ -649,7 +646,7 @@ Section: 插件
 Description: 老电视锁屏动画，铺满收成横线再缩成光点消失。15PM专用，Muse 编译
 Name: TVLock
 Author: Wes
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/com-wrp1002-tvlock/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-wrp1002-tvlock/js.json?v=3
 
 Package: com.yourepo.axs.screencore
 Architecture: iphoneos-arm64e
@@ -668,7 +665,7 @@ Description: 这是王云龙抄袭的分屏
 Name: ScreenCore
 Author: 王云龙 <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/screencore.png
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/com-yourepo-axs-screencore/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-yourepo-axs-screencore/js.json?v=3
 
 Package: cum.wkk.hidevpn
 Architecture: iphoneos-arm64e
@@ -687,7 +684,7 @@ Description: 隐藏状态栏一切vpn展示。
 Name: HideVPN
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/02/27/b15bc0d82eb3578fcc1afab7a9d2b991.png
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/cum-wkk-hidevpn/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/cum-wkk-hidevpn/js.json?v=3
 
 Package: eg.anubistweaks.translux
 Architecture: iphoneos-arm64e
@@ -708,9 +705,8 @@ Description: Advanced translation integration for iOS with OCR support. Adds tra
 Name: TransLux
 Author: AnubisTweaks
 Depiction: https://pinpal.github.io/Sileo-Depiction-WebViews/?json=https://raw.githubusercontent.com/AnubisTweaks/AnubisTweaks.github.io/main/assets/json/translux/translux.json&name=TransLux&dev=AnubisTweaks
-SileoDepiction: https://raw.githubusercontent.com/AnubisTweaks/AnubisTweaks.github.io/main/assets/json/translux/translux.json
 Icon: https://raw.githubusercontent.com/AnubisTweaks/AnubisTweaks.github.io/main/assets/icons/translux/icon.png
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/eg-anubistweaks-translux/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/eg-anubistweaks-translux/js.json?v=3
 
 Package: iya.banana.ios27animation
 Architecture: iphoneos-arm64e
@@ -728,7 +724,7 @@ Section: 插件
 Description: iOS27-inspired system animations for iOS15-18.
 Name: iOS27 Animation
 Author: Banana
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/iya-banana-ios27animation/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/iya-banana-ios27animation/js.json?v=3
 
 Package: me.lau.atria
 Architecture: iphoneos-arm64e
@@ -748,7 +744,7 @@ Section: 插件
 Description: 主屏幕布局编辑器，自定义行列、图标大小、间距、标签与 Dock。
 Name: Atria
 Author: ren7995
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/me-lau-atria/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/me-lau-atria/js.json?v=3
 
 Package: com.johndie.triggr
 Architecture: iphoneos-arm64e
@@ -767,8 +763,7 @@ Description: Make any button, gesture or event do anything you want. Activator, 
 Name: Triggr
 Author: Jond_ie
 Depiction: https://jond-ie.github.io/repo/depictions/com.johndie.triggr.html
-SileoDepiction: https://jond-ie.github.io/repo/depictions/com.johndie.triggr.json
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/com-johndie-triggr/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-johndie-triggr/js.json?v=3
 
 Package: wiki.qaq.umbra.patcher
 Architecture: iphoneos-arm64e
@@ -790,7 +785,7 @@ Description: Convert supported tweak packages for RootHide custom firmware.
 Name: Umbra Patcher
 Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Support: https://github.com/owngoal-dev/RootHidePatcher/issues
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/wiki-qaq-umbra-patcher/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/wiki-qaq-umbra-patcher/js.json?v=3
 
 Package: wiki.qaq.umbra
 Architecture: iphoneos-arm64e
@@ -810,4 +805,4 @@ Section: 插件
 Description: Hide custom firmware from apps in RootHide environments.
 Name: Umbra (RootHide Manager)
 Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
-Sileodepiction: https://moerxin.github.io/repo/sileodepiction/wiki-qaq-umbra/js.json
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/wiki-qaq-umbra/js.json?v=3
