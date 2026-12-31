@@ -685,6 +685,25 @@ Description: iOS27-inspired system animations for iOS15-18.
 Name: iOS27 Animation
 Author: Banana
 
+Package: me.lau.atria
+Architecture: iphoneos-arm64e
+Version: 1.4.3
+Maintainer: ren7995
+Installed-Size: 992
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: com.sini921.atria, com.cysxl.atria
+Replaces: com.sini921.atria, com.cysxl.atria
+Filename: debs/me.lau.atria_1.4.3_iphoneos-arm64e.deb
+Size: 481744
+MD5sum: 25c9d33c6dd81802342e972e12e51d0c
+SHA1: f9f1c7c9a9a30d298de154fbb3d3306815262283
+SHA256: 8ecfeb8a4fa6b96f3fa19c163eec9bf99af6b08567ce4dee2f18dff40e587705
+SHA512: cf3ef2d254b21e334bbf1c207d5b00ca0557aaef94545282d7ea20c897d1771561157202eb2794d56c7c65af3bef9dacb2b59db2aaf5d00a98c3551a5138aaa7
+Section: 插件
+Description: 主屏幕布局编辑器，自定义行列、图标大小、间距、标签与 Dock。
+Name: Atria
+Author: ren7995
+
 Package: com.johndie.triggr
 Architecture: iphoneos-arm64e
 Version: 2.1.0
