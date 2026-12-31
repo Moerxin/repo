@@ -6,11 +6,11 @@ Codename: ios
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Muse
-Support: https://moerxin666.github.io/elope/
-Icon: https://moerxin666.github.io/elope/CydiaIcon.png
+Support: https://Moerxin.github.io/repo/
+Icon: https://Moerxin.github.io/repo/CydiaIcon.png
 MD5Sum:
- dcf83512aec988346c07ac1466b62cb2  37077 Packages
- f2f57e151dfc4f8edd65484d1525a2fd  16011 Packages.gz
+ 5952f510e26248e0b1c9041004da32b8  40034 Packages
+ 7074da9b7360d6562f54810adf95022e  16324 Packages.gz
 SHA256:
- 84109928a3bd2ea4e26f9f84f831b56a6be4c83030b3cc49430833f6f315744e  37077 Packages
- 4d70f95a0cf886e4bd1c360a835314436e819b3c95aa1a0bdabb21734575cff4  16011 Packages.gz
+ 1b25cc417d40844ccac6719cfb13b643d5f7791babe53d3b067945b3ad5c8cee  40034 Packages
+ 573b5473367356b3c24836a6fd979130407d1269ef3f62655fe929f75fcbce7b  16324 Packages.gz
