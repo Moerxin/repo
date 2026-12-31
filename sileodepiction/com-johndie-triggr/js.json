@@ -1,7 +1,6 @@
 {
  "minVersion": "0.1",
  "class": "DepictionTabView",
- "headerImage": "https://moerxin.github.io/repo/sileodepiction/com-johndie-triggr/settings.png",
  "tintColor": "#7c5cff",
  "tabs": [
   {
@@ -27,27 +26,6 @@
     {
      "class": "DepictionMarkdownView",
      "markdown": "- 手势触发\n- 自动化动作",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "设置页",
-     "useBoldText": true
-    },
-    {
-     "class": "DepictionScreenshotsView",
-     "itemCornerRadius": 16,
-     "itemSize": "{270,160}",
-     "screenshots": [
-      {
-       "url": "https://moerxin.github.io/repo/sileodepiction/com-johndie-triggr/settings.png",
-       "accessibilityText": "Triggr 设置页"
-      }
-     ]
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "设置 → Triggr 配置触发器。",
      "useSpacing": true
     },
     {

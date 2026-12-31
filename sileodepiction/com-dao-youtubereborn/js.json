@@ -1,7 +1,6 @@
 {
  "minVersion": "0.1",
  "class": "DepictionTabView",
- "headerImage": "https://moerxin.github.io/repo/sileodepiction/com-dao-youtubereborn/settings.png",
  "tintColor": "#7c5cff",
  "tabs": [
   {
@@ -28,22 +27,6 @@
      "class": "DepictionMarkdownView",
      "markdown": "- 去广告\n- 视频下载\n- 画中画\n- 布局自定义",
      "useSpacing": true
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "设置页",
-     "useBoldText": true
-    },
-    {
-     "class": "DepictionScreenshotsView",
-     "itemCornerRadius": 16,
-     "itemSize": "{270,160}",
-     "screenshots": [
-      {
-       "url": "https://moerxin.github.io/repo/sileodepiction/com-dao-youtubereborn/settings.png",
-       "accessibilityText": "YouTube Reborn 中文版 设置页"
-      }
-     ]
     },
     {
      "class": "DepictionMarkdownView",

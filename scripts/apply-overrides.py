@@ -41,8 +41,8 @@ for b in txt.split('\n\n'):
                 ins.append('Description: '+ds)
             nl=ins
         if sd:
-            nl=[l for l in nl if not l.startswith('Sileodepiction:')]
-            nl.append('Sileodepiction: '+sd)
+            nl=[l for l in nl if not l.lower().startswith('sileodepiction:')]
+            nl.append('SileoDepiction: '+sd)
         m+=1; out.append('\n'.join(nl))
     else: out.append(b)
 open('Packages','w',encoding='utf-8').write('\n\n'.join(out))

@@ -1,7 +1,6 @@
 {
  "minVersion": "0.1",
  "class": "DepictionTabView",
- "headerImage": "https://moerxin.github.io/repo/sileodepiction/cn-octoforce-copyvault/settings.png",
  "tintColor": "#7c5cff",
  "tabs": [
   {
@@ -27,27 +26,6 @@
     {
      "class": "DepictionMarkdownView",
      "markdown": "- 剪贴板历史\n- 搜索收藏",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "设置页",
-     "useBoldText": true
-    },
-    {
-     "class": "DepictionScreenshotsView",
-     "itemCornerRadius": 16,
-     "itemSize": "{270,160}",
-     "screenshots": [
-      {
-       "url": "https://moerxin.github.io/repo/sileodepiction/cn-octoforce-copyvault/settings.png",
-       "accessibilityText": "CopyVault 设置页"
-      }
-     ]
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "设置 → CopyVault；需激活码。",
      "useSpacing": true
     },
     {

@@ -1,7 +1,6 @@
 {
  "minVersion": "0.1",
  "class": "DepictionTabView",
- "headerImage": "https://moerxin.github.io/repo/sileodepiction/cn-octoforce-squidextender/settings.png",
  "tintColor": "#7c5cff",
  "tabs": [
   {
@@ -27,27 +26,6 @@
     {
      "class": "DepictionMarkdownView",
      "markdown": "- 手势扩展\n- 快捷操作",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "设置页",
-     "useBoldText": true
-    },
-    {
-     "class": "DepictionScreenshotsView",
-     "itemCornerRadius": 16,
-     "itemSize": "{270,160}",
-     "screenshots": [
-      {
-       "url": "https://moerxin.github.io/repo/sileodepiction/cn-octoforce-squidextender/settings.png",
-       "accessibilityText": "SquidExtender 设置页"
-      }
-     ]
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "设置 → SquidExtender；需激活码。",
      "useSpacing": true
     },
     {

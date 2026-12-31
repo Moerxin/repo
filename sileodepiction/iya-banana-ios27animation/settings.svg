@@ -1,1 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="640" viewBox="0 0 1080 640"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f1ff"/><stop offset="1" stop-color="#ffeef6"/></linearGradient></defs><rect width="1080" height="640" fill="url(#g)"/><text x="60" y="105" font-size="64" font-weight="700" fill="#17141f" font-family="sans-serif">iOS27 Animation</text><text x="60" y="160" font-size="32" fill="#6b6678" font-family="sans-serif">设置页预览 · Muse 源</text><rect x="60" y="210" width="960" height="72" rx="24" fill="#ffffff"/><text x="100" y="256" font-size="34" fill="#1c1c22" font-family="sans-serif">系统动画美化</text><rect x="880" y="228" width="100" height="36" rx="18" fill="#7c5cff"/><circle cx="962" cy="246" r="15" fill="#fff"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="1080" viewBox="0 0 810 1080">
+<defs><clipPath id="bc"><rect x="36" y="150" width="738" height="200" rx="28"/></clipPath><clipPath id="ic"><rect x="0" y="0" width="96" height="96" rx="22"/></clipPath></defs>
+<rect width="810" height="1080" fill="#F2F2F7"/>
+<text x="36" y="78" font-family="Noto Sans CJK SC,sans-serif" font-size="34" fill="#007AFF">‹ 设置</text>
+<text x="405" y="78" text-anchor="middle" font-family="Noto Sans CJK SC,sans-serif" font-size="34" font-weight="bold" fill="#000">iOS27 Animati…</text>
+<rect x="36" y="120" width="738" height="150" rx="28" fill="#fff"/>
+<g transform="translate(64,147)"><image href="data:image/png;base64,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" width="96" height="96" clip-path="url(#ic)"/></g>
+<text x="190" y="190" font-family="Noto Sans CJK SC,sans-serif" font-size="42" font-weight="bold" fill="#000">iOS27 Animation</text>
+<text x="190" y="235" font-family="Noto Sans CJK SC,sans-serif" font-size="28" fill="#8E8E93">设置</text>
+<text x="56" y="340" font-family="Noto Sans CJK SC,sans-serif" font-size="26" fill="#8E8E93">购买与支持</text>
+<rect x="36" y="358" width="738" height="76" fill="#fff"/>
+<text x="64" y="408" font-family="Noto Sans CJK SC,sans-serif" font-size="32" fill="#000">QQ群：1126594257</text>
+<line x1="64" y1="434" x2="774" y2="434" stroke="#E5E5EA"/>
+<rect x="36" y="434" width="738" height="76" fill="#fff"/>
+<text x="64" y="484" font-family="Noto Sans CJK SC,sans-serif" font-size="32" fill="#000">Discord 社区</text>
+<line x1="64" y1="510" x2="774" y2="510" stroke="#E5E5EA"/>
+<rect x="36" y="510" width="738" height="76" fill="#fff"/>
+<text x="64" y="560" font-family="Noto Sans CJK SC,sans-serif" font-size="32" fill="#000">Banana 越狱源</text>
+<line x1="64" y1="586" x2="774" y2="586" stroke="#E5E5EA"/>
+<text x="56" y="634" font-family="Noto Sans CJK SC,sans-serif" font-size="26" fill="#8E8E93">授权</text>
+<rect x="36" y="652" width="738" height="76" fill="#fff"/>
+<text x="64" y="702" font-family="Noto Sans CJK SC,sans-serif" font-size="32" fill="#000">授权状态</text>
+<text x="740" y="702" text-anchor="end" font-family="sans-serif" font-size="36" fill="#C7C7CC">›</text>
+<line x1="64" y1="728" x2="774" y2="728" stroke="#E5E5EA"/>
+<rect x="36" y="728" width="738" height="76" fill="#fff"/>
+<text x="64" y="778" font-family="Noto Sans CJK SC,sans-serif" font-size="32" fill="#000">激活授权</text>
+<line x1="64" y1="804" x2="774" y2="804" stroke="#E5E5EA"/>
+<rect x="36" y="804" width="738" height="76" fill="#fff"/>
+<text x="64" y="854" font-family="Noto Sans CJK SC,sans-serif" font-size="32" fill="#000">立即续签</text>
+<line x1="64" y1="880" x2="774" y2="880" stroke="#E5E5EA"/>
+<rect x="36" y="880" width="738" height="76" fill="#fff"/>
+<text x="64" y="930" font-family="Noto Sans CJK SC,sans-serif" font-size="32" fill="#000">自助更换绑定设备</text>
+<line x1="64" y1="956" x2="774" y2="956" stroke="#E5E5EA"/>
+<text x="56" y="1004" font-family="Noto Sans CJK SC,sans-serif" font-size="26" fill="#8E8E93">iOS27 动画</text>
+</svg>

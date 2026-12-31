@@ -1,7 +1,6 @@
 {
  "minVersion": "0.1",
  "class": "DepictionTabView",
- "headerImage": "https://moerxin.github.io/repo/sileodepiction/wiki-qaq-umbra/settings.png",
  "tintColor": "#7c5cff",
  "tabs": [
   {
@@ -27,27 +26,6 @@
     {
      "class": "DepictionMarkdownView",
      "markdown": "- 隐藏越狱特征\n- roothide 管理",
-     "useSpacing": true
-    },
-    {
-     "class": "DepictionSubheaderView",
-     "title": "设置页",
-     "useBoldText": true
-    },
-    {
-     "class": "DepictionScreenshotsView",
-     "itemCornerRadius": 16,
-     "itemSize": "{270,160}",
-     "screenshots": [
-      {
-       "url": "https://moerxin.github.io/repo/sileodepiction/wiki-qaq-umbra/settings.png",
-       "accessibilityText": "Umbra 设置页"
-      }
-     ]
-    },
-    {
-     "class": "DepictionMarkdownView",
-     "markdown": "设置 → Umbra。",
      "useSpacing": true
     },
     {
