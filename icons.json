@@ -222,12 +222,12 @@
     "width": 87
   },
   "com.muse.ccpower": {
-    "deb": "com.muse.ccpower_1.0.12_iphoneos-arm64e.deb",
+    "deb": "com.muse.ccpower_1.0.20_iphoneos-arm64e.deb",
     "height": 58,
     "size": 2863,
     "source": "./Library/ControlCenter/CCSupport_Providers/CCPower.bundle/SettingsIcon@2x.png",
     "url": "https://moerxin.github.io/repo/sileodepiction/com-muse-ccpower/icon.png",
-    "version": "1.0.12",
+    "version": "1.0.20",
     "width": 58
   },
   "com.muse.islandglow": {
