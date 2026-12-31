@@ -1,4 +1,244 @@
 {
+  "_candidates": {
+    "com.0xkuj.blockwaupdates": [],
+    "com.axs.snapper3tag": [
+      {
+        "path": "./Library/PreferenceBundles/AxsOCRPrefs.bundle/icon@2x.png",
+        "score": -1,
+        "size": 3446,
+        "wh": null
+      },
+      {
+        "path": "./var/mobile/Library/pkgmirror/Library/PreferenceBundles/AxsOCRPrefs.bundle/icon@2x.png",
+        "score": -1,
+        "size": 3446,
+        "wh": null
+      }
+    ],
+    "com.axs.zzfilter": [],
+    "com.dao.youtubereborn": [
+      {
+        "path": "Library/Application Support/YouTubeReborn.bundle/ytrebornbuttonaudioblack.png",
+        "score": -1,
+        "size": 365,
+        "wh": [
+          96,
+          96
+        ]
+      },
+      {
+        "path": "Library/Application Support/YouTubeReborn.bundle/ytrebornbuttonaudiowhite.png",
+        "score": -1,
+        "size": 366,
+        "wh": [
+          96,
+          96
+        ]
+      },
+      {
+        "path": "Library/Application Support/YouTubeReborn.bundle/ytrebornbuttonblack.png",
+        "score": -1,
+        "size": 48361,
+        "wh": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "path": "Library/Application Support/YouTubeReborn.bundle/ytrebornbuttondownload.png",
+        "score": -1,
+        "size": 51484,
+        "wh": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "path": "Library/Application Support/YouTubeReborn.bundle/ytrebornbuttonvideoblack.png",
+        "score": -1,
+        "size": 294,
+        "wh": [
+          96,
+          96
+        ]
+      },
+      {
+        "path": "Library/Application Support/YouTubeReborn.bundle/ytrebornbuttonvideowhite.png",
+        "score": -1,
+        "size": 294,
+        "wh": [
+          96,
+          96
+        ]
+      },
+      {
+        "path": "Library/Application Support/YouTubeReborn.bundle/ytrebornbuttonwhite.png",
+        "score": -1,
+        "size": 51436,
+        "wh": [
+          1024,
+          1024
+        ]
+      }
+    ],
+    "com.niceios.nicehelper-roothide": [],
+    "com.opa334.altlist": [],
+    "com.opa334.ccsupport": [
+      {
+        "path": "Library/Application Support/CCSupport/com.apple.FocusUIModule@2x.png",
+        "score": -1,
+        "size": 642,
+        "wh": [
+          58,
+          58
+        ]
+      },
+      {
+        "path": "Library/Application Support/CCSupport/com.apple.FocusUIModule@3x.png",
+        "score": -1,
+        "size": 954,
+        "wh": [
+          87,
+          87
+        ]
+      },
+      {
+        "path": "Library/Application Support/CCSupport/com.apple.control-center.AudioModule@2x.png",
+        "score": -1,
+        "size": 1078,
+        "wh": [
+          58,
+          58
+        ]
+      },
+      {
+        "path": "Library/Application Support/CCSupport/com.apple.control-center.AudioModule@3x.png",
+        "score": -1,
+        "size": 1245,
+        "wh": [
+          87,
+          87
+        ]
+      },
+      {
+        "path": "Library/Application Support/CCSupport/com.apple.control-center.ConnectivityModule@2x.png",
+        "score": -1,
+        "size": 1297,
+        "wh": [
+          58,
+          58
+        ]
+      },
+      {
+        "path": "Library/Application Support/CCSupport/com.apple.control-center.ConnectivityModule@3x.png",
+        "score": -1,
+        "size": 1707,
+        "wh": [
+          87,
+          87
+        ]
+      },
+      {
+        "path": "Library/Application Support/CCSupport/com.apple.control-center.DisplayModule@2x.png",
+        "score": -1,
+        "size": 1221,
+        "wh": [
+          58,
+          58
+        ]
+      },
+      {
+        "path": "Library/Application Support/CCSupport/com.apple.control-center.DisplayModule@3x.png",
+        "score": -1,
+        "size": 1350,
+        "wh": [
+          87,
+          87
+        ]
+      },
+      {
+        "path": "Library/Application Support/CCSupport/com.apple.control-center.DoNotDisturbModule@2x.png",
+        "score": -1,
+        "size": 1006,
+        "wh": [
+          58,
+          58
+        ]
+      },
+      {
+        "path": "Library/Application Support/CCSupport/com.apple.control-center.DoNotDisturbModule@3x.png",
+        "score": -1,
+        "size": 1201,
+        "wh": [
+          87,
+          87
+        ]
+      },
+      {
+        "path": "Library/Application Support/CCSupport/com.apple.control-center.OrientationLockModule@2x.png",
+        "score": -1,
+        "size": 1527,
+        "wh": [
+          58,
+          58
+        ]
+      },
+      {
+        "path": "Library/Application Support/CCSupport/com.apple.control-center.OrientationLockModule@3x.png",
+        "score": -1,
+        "size": 1898,
+        "wh": [
+          87,
+          87
+        ]
+      }
+    ],
+    "com.opa334.libsandy": [],
+    "com.rain.raincontainer": [
+      {
+        "path": "./Library/PreferenceBundles/CraneSwitcherPrefs.bundle/icon.png",
+        "score": -1,
+        "size": 1257,
+        "wh": null
+      },
+      {
+        "path": "./Library/PreferenceBundles/CraneSwitcherPrefs.bundle/icon@2x.png",
+        "score": -1,
+        "size": 2353,
+        "wh": null
+      },
+      {
+        "path": "./Library/PreferenceBundles/CraneSwitcherPrefs.bundle/icon@3x.png",
+        "score": -1,
+        "size": 4019,
+        "wh": null
+      },
+      {
+        "path": "./var/mobile/Library/pkgmirror/Library/PreferenceBundles/CraneSwitcherPrefs.bundle/icon.png",
+        "score": -1,
+        "size": 1257,
+        "wh": null
+      },
+      {
+        "path": "./var/mobile/Library/pkgmirror/Library/PreferenceBundles/CraneSwitcherPrefs.bundle/icon@2x.png",
+        "score": -1,
+        "size": 2353,
+        "wh": null
+      },
+      {
+        "path": "./var/mobile/Library/pkgmirror/Library/PreferenceBundles/CraneSwitcherPrefs.bundle/icon@3x.png",
+        "score": -1,
+        "size": 4019,
+        "wh": null
+      }
+    ],
+    "com.roothide.patchloader": [],
+    "dev.theos.orion14": [],
+    "ellekit": [],
+    "preferenceloader": [],
+    "rootless-compat": [],
+    "ws.hbang.alderis": []
+  },
   "cn.octoforce.copyvault": {
     "deb": "cn.octoforce.copyvault_1.9.0_iphoneos-arm64e.deb",
     "height": 88,
