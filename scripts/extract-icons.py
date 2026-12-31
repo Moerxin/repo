@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # 从 debs/*.deb 里提取插件实际图标，写到 sileodepiction/<slug>/icon.png
 # 只读 deb 内的 PNG 资源，不执行包内任何代码；单包失败不影响其他包。
-import io, json, os, plistlib, re, struct, subprocess, sys, tarfile
+import io, json, os, plistlib, re, struct, subprocess, sys, tarfile, zlib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
@@ -62,6 +62,73 @@ def png_size(raw):
         off += 12 + ln
     return None
 
+
+def convert_cgbi(raw):
+    """iPhone 优化 PNG (CgBI) 转标准 PNG，否则非 iOS 端/Sileo 可能显示空白。失败返回原图。"""
+    try:
+        if raw[:8] != b'\x89PNG\r\n\x1a\n':
+            return raw
+        off, ihdr, idat, cgbi = 8, None, b'', False
+        while off + 8 <= len(raw):
+            ln = struct.unpack('>I', raw[off:off+4])[0]
+            typ = raw[off+4:off+8]
+            data = raw[off+8:off+8+ln]
+            if typ == b'CgBI':
+                cgbi = True
+            elif typ == b'IHDR':
+                ihdr = data
+            elif typ == b'IDAT':
+                idat += data
+            off += 12 + ln
+        if not cgbi or not ihdr:
+            return raw
+        w, h, depth, ctype = struct.unpack('>IIBB', ihdr[:10])
+        if depth != 8 or ctype not in (2, 6):
+            return raw
+        bpp = 4 if ctype == 6 else 3
+        dec = zlib.decompressobj(-15).decompress(idat)
+        stride = w * bpp
+        if len(dec) < (stride + 1) * h:
+            return raw
+        out_rows, prev = [], bytearray(stride)
+        pos = 0
+        for _y in range(h):
+            filt = dec[pos]; pos += 1
+            row = bytearray(dec[pos:pos+stride]); pos += stride
+            for i in range(stride):
+                a = row[i-bpp] if i >= bpp else 0
+                b = prev[i]
+                c = prev[i-bpp] if i >= bpp else 0
+                if filt == 1:
+                    row[i] = (row[i] + a) & 0xff
+                elif filt == 2:
+                    row[i] = (row[i] + b) & 0xff
+                elif filt == 3:
+                    row[i] = (row[i] + (a + b) // 2) & 0xff
+                elif filt == 4:
+                    pp = a + b - c
+                    pa, pb, pc = abs(pp-a), abs(pp-b), abs(pp-c)
+                    pr = a if (pa <= pb and pa <= pc) else (b if pb <= pc else c)
+                    row[i] = (row[i] + pr) & 0xff
+            # BGRA -> RGBA，去预乘
+            for i in range(0, stride, bpp):
+                row[i], row[i+2] = row[i+2], row[i]
+                if bpp == 4:
+                    al = row[i+3]
+                    if 0 < al < 255:
+                        for j in range(3):
+                            row[i+j] = min(255, row[i+j] * 255 // al)
+            out_rows.append(b'\x00' + bytes(row))
+            prev = row
+        def chunk(typ, data):
+            c = struct.pack('>I', len(data)) + typ + data
+            return c + struct.pack('>I', zlib.crc32(typ + data) & 0xffffffff)
+        return (b'\x89PNG\r\n\x1a\n' + chunk(b'IHDR', ihdr)
+                + chunk(b'IDAT', zlib.compress(b''.join(out_rows)))
+                + chunk(b'IEND', b''))
+    except Exception:
+        return raw
+
 EXCLUDE = ('banner', 'screenshot', 'preview', 'background', 'wallpaper',
            'header', 'launchimage', 'splash', 'chevron', 'arrow',
            'checkmark', 'separator', 'shadow', 'mask', 'placeholder')
@@ -96,7 +163,9 @@ def score(path, size, wh, hinted):
         s += 35
     if 'application support/' in p and 'button' in base and w >= 256:
         s += 40  # 如 YouTubeReborn 的大图 logo 按钮
-    if 'appicon' in base:
+    if base.startswith('settingsicon'):
+        s += 65
+    elif 'appicon' in base:
         s += 45
     elif base.startswith('icon'):
         s += 45
@@ -221,6 +290,7 @@ def main():
         sc, src, data, wh = best
         d = os.path.join('sileodepiction', slug(pkg))
         os.makedirs(d, exist_ok=True)
+        data = convert_cgbi(data)
         with open(os.path.join(d, 'icon.png'), 'wb') as f:
             f.write(data)
         manifest[pkg] = {'version': ver, 'deb': fn, 'source': src,
