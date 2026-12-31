@@ -222,25 +222,6 @@ Description: 刀刀补充汉化，并在插件列表左侧增加架构指示器(
 Name: Sileo(RootHide)
 Author: Amy While
 
-Package: com.dao.speedster
-Architecture: iphoneos-arm64e
-Version: 2.2.3.1
-Maintainer: Hoangdus & daodao
-Installed-Size: 432
-Depends: firmware (>=13.0)
-Conflicts: com.hoangdus.speedster, com.hk.speedster.cn.rl
-Filename: debs/Speedster_RootHide_2.2.3.1.deb
-Size: 40740
-MD5sum: 68ec252a4992d38aac279b648019a090
-SHA1: eae6bf97d91ea41c8410089f19bd731fae1460c7
-SHA256: 16320a994958eaca3d0eebe6d27800c181cd6dbf1acea24fb5eb52c3a9b4eb01
-SHA512: 5a55de823d41f912cc3d8fb0b1a3070ddd16bd50910d3cc027f699c494e5786b67cd9c65b25a23e80393014550ec678ee7d042b99e92bc0aeec6d6586c47602d
-Section: 插件
-Description: 更快的 iOS 动画，根据开源编译，已带汉化。
-Name: Speedster(RootHide)
-Author: Hoangdus & daodao
-SileoDepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/speedster/js.json
-
 Package: com.dao.youtubereborn
 Architecture: iphoneos-arm64e
 Version: 4.2.6-2
@@ -533,6 +514,23 @@ SHA512: 233d3ff641bad05a58913154a433801f2b0b973821d6e449d18f02072da501e44bb0625e
 Section: 插件
 Description: 灵动岛发光描边，单色和流光溢彩，带光晕扩散调节。15PM专用，Ai制作有问题自己研究
 Name: 呼吸岛
+Author: Muse
+
+Package: com.muse.speedanim
+Architecture: iphoneos-arm64e
+Version: 1.3.4
+Maintainer: Muse
+Installed-Size: 228
+Depends: mobilesubstrate, preferenceloader, firmware (>= 17.0)
+Filename: debs/com.muse.speedanim_1.3.4_iphoneos-arm64e.deb
+Size: 68288
+MD5sum: 890e47772c6d364aaeeb1632db18801d
+SHA1: 6d883a3809ea60a8c3ba3bd456f7a7931294a3d0
+SHA256: c94c7f1879e0fc0f1315ca21f6a3741c54f5532d5411693942130c537d48813d
+SHA512: e6601fbeb24f8be1310d8cc8f4a974faddb36fee30e0b94cf158b88d9753be945fca29e7b2a96526fe9a8e757a89821abde5fbeaa95bcb14a61cae095e58fc15
+Section: 插件
+Description: 系统动画加速，程序/应用内/文件夹/屏幕分组调节。Ai制作有问题自己研究
+Name: 动画加速
 Author: Muse
 
 Package: com.oakstheawesome.solo
