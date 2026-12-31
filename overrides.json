@@ -120,5 +120,8 @@
   },
   "pkg:wiki.qaq.umbra": {
     "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/wiki-qaq-umbra/js.json?v=3"
+  },
+  "pkg:com.muse.ccpower": {
+    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-muse-ccpower/js.json?v=3"
   }
 }

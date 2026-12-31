@@ -15,7 +15,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "控制中心注销模块，一键注销。",
+     "markdown": "控制中心注销模块，单击直接注销，无长按功能。",
      "useSpacing": true
     },
     {
@@ -25,13 +25,13 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "- 控制中心注销",
+     "markdown": "- 单击注销",
      "useSpacing": true
     },
     {
      "class": "DepictionTableTextView",
      "title": "版本",
-     "text": "2.0.0-1"
+     "text": "2.0.1"
     },
     {
      "class": "DepictionTableTextView",

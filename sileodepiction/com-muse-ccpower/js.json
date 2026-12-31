@@ -1,0 +1,58 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "tintColor": "#7c5cff",
+ "tabs": [
+  {
+   "tabname": "详情",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "CCPower",
+     "useBoldText": true,
+     "useBottomMargin": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "控制中心电源菜单，点按图标弹窗。设置在 设置 → 控制中心 → CCPower。",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "功能",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 电池健康度（一位小数）、运行时间、存储、内存信息\n- 注销、重启、软重启、安全模式、关机、刷新图标、重启用户空间\n- 半透明模糊弹窗，操作前可确认",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "版本",
+     "text": "1.0.12"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "作者",
+     "text": "Netskao"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "架构",
+     "text": "iphoneos-arm64e"
+    },
+    {
+     "class": "DepictionSpacerView",
+     "spacing": 8
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Muse 源 · https://moerxin.github.io/repo/",
+     "useSpacing": true
+    }
+   ]
+  }
+ ]
+}

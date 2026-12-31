@@ -2,6 +2,7 @@
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"; cd "$ROOT"
 REPO_URL="${REPO_URL:-https://moerxin666.github.io/elope/}"; mkdir -p debs
+python3 scripts/unpack-debs.py
 python3 scripts/depiction-png.py || true
 command -v apt-ftparchive >/dev/null 2>&1 || { echo "缺少 apt-ftparchive"; exit 1; }
 DEBS_ABS="$ROOT/debs"
