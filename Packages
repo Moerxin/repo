@@ -630,21 +630,20 @@ SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-rain-rainconta
 
 Package: com.skypain.ccresprings
 Architecture: iphoneos-arm64e
-Version: 2.0.0-1
+Version: 2.0.1
 Maintainer: Mr.Zhang
-Installed-Size: 192
 Depends: com.opa334.ccsupport
 Conflicts: com.skypain.ccrespring
-Filename: debs/com.skypain.ccresprings_2.0.0-1_iphoneos-arm64e.deb
-Size: 19216
-MD5sum: b278a6209aa4405f57f66aa005444389
-SHA1: b12ce8d61bdfa6d250246091f3eb7a74db946cfa
-SHA256: 96b372caf1d6e64ef60652a7ffa81b57c8ad0924985e6642097e9dc4a14576e6
-SHA512: fe2aaa5ad24f9f7626d6ad9adb31c6cc2f0b3566b57195afe030b59216a27d011897db192089ab37d099d5e2b695456cdab9e3d9bc6c2578ec6e673b80146ba6
+Filename: debs/com.skypain.ccresprings_2.0.1_iphoneos-arm64e.deb
+Size: 13364
+MD5sum: 81dbf753a51e81302f7ee22028466654
+SHA1: 88c7a3c9aaec7737d5e71dfbc54b24da4e5172df
+SHA256: 67e971745c763fa08aebb1dc9525196048cfd123abc4351d9412127793e6ef79
+SHA512: eecb50e58ec723d4f1f8fb0452af6b79986d6735c5be40a305502a0e5c12c2d046bd1c7e4fc142c537ca8a4679fb348c3887a352c2fd4f89b8e0696a7547ce7f
 Section: 插件
 Description: 控制中心注销模块
  * 单击注销
- * 长按打开其他功能选项
+ * 无长按功能（Muse 编译）
 Name: CCRespring 注销模块
 Author: Mr.Zhang
 Icon: https://TrollStoreX.Github.io/sileodepiction/CCRespring/icon.png

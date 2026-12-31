@@ -9,8 +9,8 @@ Description: Muse
 Support: https://Moerxin.github.io/repo/
 Icon: https://Moerxin.github.io/repo/CydiaIcon.png
 MD5Sum:
- b2b3546870634723dd5e752cc0d9f558  40805 Packages
- 785344610650196e8fa605a9d8fb274f  16707 Packages.gz
+ b27caca26828686ab03c5e60f73ec363  40783 Packages
+ 53906a3e60ecb1ccf8743348425d30c0  16700 Packages.gz
 SHA256:
- 7cc81256653885d32e8a0702b9127b3675f0f993b1d7c60474afc9fce0c18858  40805 Packages
- d4f4bfb770bfc1e864bedba447e99849f6d89e1acfcba274e0b9c0d320b73d59  16707 Packages.gz
+ a47faabb8026f35cfb3f25d66b68872fd71ad853fa17a2f55e68860a51321695  40783 Packages
+ 78ccda94bece7e9971aae1a410ec3457c55cdbb7b4b85fea7014dfe3ce0928ea  16700 Packages.gz
