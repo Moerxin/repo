@@ -610,6 +610,23 @@ Author: Mr.Zhang
 SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/CCRespring/js.json
 Icon: https://TrollStoreX.Github.io/sileodepiction/CCRespring/icon.png
 
+Package: com.wrp1002.tvlock
+Architecture: iphoneos-arm64e
+Version: 1.2.10
+Maintainer: Wes
+Installed-Size: 544
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.wrp1002.tvlock_1.2.10_iphoneos-arm64e.deb
+Size: 162956
+MD5sum: 8bf43834e5f60856786cda55c1ab2b2b
+SHA1: 16df5d2185fefc12d8a53e64b04def1b42377372
+SHA256: 2892369f6f1f81e1fabb015f8544d68499045742747069486353b2d68d7dd008
+SHA512: b9c0f5f4fff9b1e9a37bbb3b8378fc8203329d47ae35ef3976dda11fb763ac438b32b6c1391f4fef78ee59378229a1c7802bc979db47338159f38672072e30e9
+Section: 插件
+Description: 老电视锁屏动画，铺满收成横线再缩成光点消失。15PM专用，Muse 编译
+Name: TVLock
+Author: Wes
+
 Package: com.yourepo.axs.screencore
 Architecture: iphoneos-arm64e
 Version: 1.0.6-1
