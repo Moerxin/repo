@@ -4,6 +4,8 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"; cd "$ROOT"
 REPO_URL="${REPO_URL:-https://moerxin666.github.io/elope/}"; mkdir -p debs
 python3 scripts/unpack-debs.py
 python3 scripts/depiction-png.py || true
+# 提取各插件实际图标到 sileodepiction/<slug>/icon.png（失败不影响索引）
+python3 scripts/extract-icons.py || echo "(图标提取跳过)"
 command -v apt-ftparchive >/dev/null 2>&1 || { echo "缺少 apt-ftparchive"; exit 1; }
 DEBS_ABS="$ROOT/debs"
 if apt-ftparchive packages "$DEBS_ABS" >/dev/null 2>&1; then
