@@ -344,7 +344,7 @@ Description: 在键盘上养只小猫，打字时陪你拍键、跳跃、探头�
 Name: KeyboardCat
 Author: Axs
 SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-axs-keyboardcat/js.json?v=3
-Icon: https://moerxin.github.io/repo/sileodepiction/com-axs-keyboardcat/icon.png?v=2
+Icon: https://axs66.github.io/pro/icon/keyboardcat.png
 
 Package: com.axs.snapper3tag
 Architecture: iphoneos-arm64e
@@ -404,7 +404,7 @@ Description: Snapper3 功能扩展，目前包含：截图标记 + 长截图 + O
 Name: Snapper3 Expand
 Author: Axs <qiaozhini000@163.com>
 SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-axs-snapper3tag/js.json?v=3
-Icon: https://moerxin.github.io/repo/sileodepiction/com-axs-snapper3tag/icon.png?v=2
+Icon: https://axs66.github.io/pro/icon/snapper.png
 
 Package: com.axs.zzfilter
 Architecture: iphoneos-arm64e
