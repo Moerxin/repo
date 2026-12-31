@@ -1,0 +1,209 @@
+{
+  "cn.octoforce.copyvault": {
+    "deb": "cn.octoforce.copyvault_1.9.0_iphoneos-arm64e.deb",
+    "height": 88,
+    "size": 5573,
+    "source": "Library/PreferenceBundles/CopyVaultPrefs.bundle/CopyVault@3x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/cn-octoforce-copyvault/icon.png",
+    "version": "1.9.0",
+    "width": 87
+  },
+  "cn.octoforce.squidextender": {
+    "deb": "cn.octoforce.squidextender_3.7.4_iphoneos-arm64e.deb",
+    "height": 67,
+    "size": 2624,
+    "source": "./Library/PreferenceBundles/SquidExtenderPrefs.bundle/SquidExtender@3x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/cn-octoforce-squidextender/icon.png",
+    "version": "3.7.4",
+    "width": 87
+  },
+  "com.Axs.floating-view": {
+    "deb": "com.mo.floating-view_1.6.0-6_iphoneos-arm64e.deb",
+    "height": 87,
+    "size": 3331,
+    "source": "./Library/PreferenceBundles/floatingViewPrefs.bundle/icon@3x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/com-axs-floating-view/icon.png",
+    "version": "1.6.0-6",
+    "width": 87
+  },
+  "com.axs.keyboardcat": {
+    "deb": "com.axs.keyboardcat_5.2.0-19_iphoneos-arm64e.deb",
+    "height": 60,
+    "size": 10255,
+    "source": "./Library/PreferenceBundles/AxsKeyboardCatPrefs.bundle/icon@2x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/com-axs-keyboardcat/icon.png",
+    "version": "5.2.0-19",
+    "width": 60
+  },
+  "com.dao.prefnest": {
+    "deb": "PrefNest_RootHide_1.2.3.deb",
+    "height": 87,
+    "size": 10563,
+    "source": "./Library/PreferenceBundles/PrefNestPreferences.bundle/Icon@3x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/com-dao-prefnest/icon.png",
+    "version": "1.2.3",
+    "width": 87
+  },
+  "com.dao.sileo": {
+    "deb": "Sileo_RootHide_2.5.1-15.deb",
+    "height": 120,
+    "size": 3072,
+    "source": "./Applications/Sileo.app/AppIcon60x60@2x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/com-dao-sileo/icon.png",
+    "version": "2.5.1-15",
+    "width": 120
+  },
+  "com.iosdump.appdata": {
+    "deb": "com.iosdump.appdata_2.7.5_iphoneos-arm64e.deb",
+    "height": 87,
+    "size": 12421,
+    "source": "./Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/com-iosdump-appdata/icon.png",
+    "version": "2.7.5",
+    "width": 87
+  },
+  "com.johndie.triggr": {
+    "deb": "triggr_2.1.0_zh-Hans_6.deb",
+    "height": 87,
+    "size": 1954,
+    "source": "./Library/PreferenceBundles/Triggr.bundle/icon@3x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/com-johndie-triggr/icon.png",
+    "version": "2.1.0",
+    "width": 87
+  },
+  "com.jontelang.snapper3": {
+    "deb": "com.jontelang.snapper3_1.2.1_iphoneos-arm64e.deb",
+    "height": 87,
+    "size": 6639,
+    "source": "./Library/PreferenceBundles/Snapper3Preferences.bundle/images/settings/SnapperPreferences@3x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/com-jontelang-snapper3/icon.png",
+    "version": "1.2.1",
+    "width": 87
+  },
+  "com.muse.ccpower": {
+    "deb": "com.muse.ccpower_1.0.12_iphoneos-arm64e.deb",
+    "height": 100,
+    "size": 3479,
+    "source": "./Library/ControlCenter/CCSupport_Providers/CCPower.bundle/Icon@3x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/com-muse-ccpower/icon.png",
+    "version": "1.0.12",
+    "width": 100
+  },
+  "com.muse.islandglow": {
+    "deb": "com.muse.islandglow_1.0.70_iphoneos-arm64e.deb",
+    "height": 87,
+    "size": 3635,
+    "source": "./Library/PreferenceBundles/IslandGlowPrefs.bundle/icon@3x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/com-muse-islandglow/icon.png",
+    "version": "1.0.70",
+    "width": 87
+  },
+  "com.muse.speedanim": {
+    "deb": "com.muse.speedanim_1.5.0_iphoneos-arm64e.deb",
+    "height": 87,
+    "size": 13902,
+    "source": "./Library/PreferenceBundles/SpeedAnimPrefs.bundle/icon@3x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/com-muse-speedanim/icon.png",
+    "version": "1.5.0",
+    "width": 87
+  },
+  "com.niceios.nicebarx17-roothide": {
+    "deb": "com.niceios.nicebarx17-roothide_1.0.0.7-3_iphoneos-arm64e.deb",
+    "height": 87,
+    "size": 8764,
+    "source": "./Library/PreferenceBundles/NiceBarX.bundle/icon@3x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/com-niceios-nicebarx17-roothide/icon.png",
+    "version": "1.0.0.7-3",
+    "width": 87
+  },
+  "com.oakstheawesome.solo": {
+    "deb": "com.oakstheawesome.solo_1.0.0_iphoneos-arm64e.deb",
+    "height": 87,
+    "size": 7164,
+    "source": "./Library/PreferenceBundles/SoloPrefs.bundle/icon@3x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/com-oakstheawesome-solo/icon.png",
+    "version": "1.0.0",
+    "width": 87
+  },
+  "com.opa334.crane": {
+    "deb": "com.opa334.crane_1.3.18-2_iphoneos-arm64e.deb",
+    "height": 87,
+    "size": 2255,
+    "source": "./Library/PreferenceBundles/CranePrefs.bundle/Icon@3x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/com-opa334-crane/icon.png",
+    "version": "1.3.18-2",
+    "width": 87
+  },
+  "com.skypain.ccresprings": {
+    "deb": "com.skypain.ccresprings_2.0.1_iphoneos-arm64e.deb",
+    "height": 100,
+    "size": 1808,
+    "source": "./Library/ControlCenter/Bundles/CCRespring.bundle/icon@3x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/com-skypain-ccresprings/icon.png",
+    "version": "2.0.1",
+    "width": 100
+  },
+  "com.wrp1002.tvlock": {
+    "deb": "com.wrp1002.tvlock_1.2.10_iphoneos-arm64e.deb",
+    "height": 87,
+    "size": 798,
+    "source": "./Library/PreferenceBundles/TVLockPrefs.bundle/icon@3x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/com-wrp1002-tvlock/icon.png",
+    "version": "1.2.10",
+    "width": 87
+  },
+  "com.yourepo.axs.screencore": {
+    "deb": "com.yourepo.axs.screencore_1.0.6-1_iphoneos-arm64e.deb",
+    "height": 87,
+    "size": 4633,
+    "source": "./Library/PreferenceBundles/ScreenCorePrefs.bundle/icon@3x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/com-yourepo-axs-screencore/icon.png",
+    "version": "1.0.6-1",
+    "width": 87
+  },
+  "eg.anubistweaks.translux": {
+    "deb": "eg.anubistweaks.translux_1.6_iphoneos-arm64e.deb",
+    "height": 87,
+    "size": 3724,
+    "source": "./Library/PreferenceBundles/TransLuxPrefs.bundle/Icon@3x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/eg-anubistweaks-translux/icon.png",
+    "version": "1.6",
+    "width": 87
+  },
+  "iya.banana.ios27animation": {
+    "deb": "iya.banana.ios27animation_2.0_iphoneos-arm64e.deb",
+    "height": 87,
+    "size": 2644,
+    "source": "Library/PreferenceBundles/I27Prefs.bundle/icon@3x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/iya-banana-ios27animation/icon.png",
+    "version": "2.0",
+    "width": 87
+  },
+  "me.lau.atria": {
+    "deb": "me.lau.atria_1.4.3_iphoneos-arm64e.deb",
+    "height": 87,
+    "size": 4018,
+    "source": "./Library/PreferenceBundles/AtriaPrefs.bundle/icon@3x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/me-lau-atria/icon.png",
+    "version": "1.4.3",
+    "width": 87
+  },
+  "wiki.qaq.umbra": {
+    "deb": "wiki.qaq.umbra_2.2.3_iphoneos-arm64e.deb",
+    "height": 120,
+    "size": 24253,
+    "source": "Applications/Umbra.app/AppIcon60x60@2x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/wiki-qaq-umbra/icon.png",
+    "version": "2.2.3",
+    "width": 120
+  },
+  "wiki.qaq.umbra.patcher": {
+    "deb": "wiki.qaq.umbra.patcher_3.0-2_iphoneos-arm64e.deb",
+    "height": 120,
+    "size": 16693,
+    "source": "Applications/Patcher.app/AppIcon60x60@2x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/wiki-qaq-umbra-patcher/icon.png",
+    "version": "3.0-2",
+    "width": 120
+  }
+}
