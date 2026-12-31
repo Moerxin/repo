@@ -170,7 +170,7 @@
   "com.dao.prefnest": {
     "deb": "PrefNest_RootHide_1.2.3.deb",
     "height": 87,
-    "size": 10563,
+    "size": 9368,
     "source": "./Library/PreferenceBundles/PrefNestPreferences.bundle/Icon@3x.png",
     "url": "https://moerxin.github.io/repo/sileodepiction/com-dao-prefnest/icon.png",
     "version": "1.2.3",
@@ -179,7 +179,7 @@
   "com.dao.sileo": {
     "deb": "Sileo_RootHide_2.5.1-15.deb",
     "height": 120,
-    "size": 3072,
+    "size": 3029,
     "source": "./Applications/Sileo.app/AppIcon60x60@2x.png",
     "url": "https://moerxin.github.io/repo/sileodepiction/com-dao-sileo/icon.png",
     "version": "2.5.1-15",
@@ -197,7 +197,7 @@
   "com.iosdump.appdata": {
     "deb": "com.iosdump.appdata_2.7.5_iphoneos-arm64e.deb",
     "height": 87,
-    "size": 12421,
+    "size": 10784,
     "source": "./Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png",
     "url": "https://moerxin.github.io/repo/sileodepiction/com-iosdump-appdata/icon.png",
     "version": "2.7.5",
@@ -223,12 +223,12 @@
   },
   "com.muse.ccpower": {
     "deb": "com.muse.ccpower_1.0.12_iphoneos-arm64e.deb",
-    "height": 100,
-    "size": 3479,
-    "source": "./Library/ControlCenter/CCSupport_Providers/CCPower.bundle/Icon@3x.png",
+    "height": 58,
+    "size": 2863,
+    "source": "./Library/ControlCenter/CCSupport_Providers/CCPower.bundle/SettingsIcon@2x.png",
     "url": "https://moerxin.github.io/repo/sileodepiction/com-muse-ccpower/icon.png",
     "version": "1.0.12",
-    "width": 100
+    "width": 58
   },
   "com.muse.islandglow": {
     "deb": "com.muse.islandglow_1.0.70_iphoneos-arm64e.deb",
@@ -286,12 +286,12 @@
   },
   "com.skypain.ccresprings": {
     "deb": "com.skypain.ccresprings_2.0.1_iphoneos-arm64e.deb",
-    "height": 100,
-    "size": 1808,
-    "source": "./Library/ControlCenter/Bundles/CCRespring.bundle/icon@3x.png",
+    "height": 150,
+    "size": 6199,
+    "source": "./Library/ControlCenter/Bundles/CCRespring.bundle/SettingsIcon@2x.png",
     "url": "https://moerxin.github.io/repo/sileodepiction/com-skypain-ccresprings/icon.png",
     "version": "2.0.1",
-    "width": 100
+    "width": 150
   },
   "com.wrp1002.tvlock": {
     "deb": "com.wrp1002.tvlock_1.2.10_iphoneos-arm64e.deb",
@@ -341,7 +341,7 @@
   "wiki.qaq.umbra": {
     "deb": "wiki.qaq.umbra_2.2.3_iphoneos-arm64e.deb",
     "height": 120,
-    "size": 24253,
+    "size": 20898,
     "source": "Applications/Umbra.app/AppIcon60x60@2x.png",
     "url": "https://moerxin.github.io/repo/sileodepiction/wiki-qaq-umbra/icon.png",
     "version": "2.2.3",
@@ -350,7 +350,7 @@
   "wiki.qaq.umbra.patcher": {
     "deb": "wiki.qaq.umbra.patcher_3.0-2_iphoneos-arm64e.deb",
     "height": 120,
-    "size": 16693,
+    "size": 14592,
     "source": "Applications/Patcher.app/AppIcon60x60@2x.png",
     "url": "https://moerxin.github.io/repo/sileodepiction/wiki-qaq-umbra-patcher/icon.png",
     "version": "3.0-2",
