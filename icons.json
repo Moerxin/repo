@@ -116,6 +116,8 @@
     ],
     "com.opa334.libsandy": [],
     "com.roothide.patchloader": [],
+    "com.ryannair05.audiosnapshotserver2": [],
+    "com.ryannair05.libmitsuha6": [],
     "dev.theos.orion14": [],
     "ellekit": [],
     "preferenceloader": [],
@@ -291,6 +293,15 @@
     "source": "./Library/PreferenceBundles/CraneSwitcherPrefs.bundle/icon@3x.png",
     "url": "https://moerxin.github.io/repo/sileodepiction/com-rain-raincontainer/icon.png",
     "version": "2.9.0-7+debug",
+    "width": 87
+  },
+  "com.ryannair05.mitsuha6": {
+    "deb": "com.ryannair05.mitsuha6_2.2.3_iphoneos-arm64e.deb",
+    "height": 87,
+    "size": 4695,
+    "source": "./Library/PreferenceBundles/MitsuhaSixPrefs.bundle/icon@3x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/com-ryannair05-mitsuha6/icon.png",
+    "version": "2.2.3",
     "width": 87
   },
   "com.skypain.ccresprings": {

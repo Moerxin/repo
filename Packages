@@ -654,6 +654,70 @@ Author: Rain
 SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-rain-raincontainer/js.json?v=3
 Icon: https://moerxin.github.io/repo/sileodepiction/com-rain-raincontainer/icon.png?v=2
 
+Package: com.ryannair05.audiosnapshotserver2
+Architecture: iphoneos-arm64e
+Version: 2.2.1
+Maintainer: Ryan Nair <ryannairtweaks@gmail.com>
+Installed-Size: 513
+Depends: mobilesubstrate, firmware (>= 15.0)
+Breaks: com.ryannair05.libmitsuha6 (<< 2.2)
+Filename: debs/com.ryannair05.audiosnapshotserver2_2.2.1_iphoneos-arm64e.deb
+Size: 30076
+MD5sum: 45a48d4dda7009f4b5328a3011cf60c0
+SHA1: 87c81eeb43b32d42f780164dad9b500bb6d45796
+SHA256: 3101eeb0cd06edeb5eef1244cb0521599a0573880f1eeb932c4ab91361988c46
+SHA512: 997f3e8843e03c75ed4dff99cbf599907a68496524d862bad5c5c338104ae42809cc1890c373cd76dab2296638e8cdb007cc066da3c03f6a204ec414b3eebd32
+Section: 插件
+Description: Mitsuha 6 音频采样服务（依赖包，装 Mitsuha 6 时自动安装，无需单独操作）。
+Tag: compatible_min::ios15.0
+Author: Ryan Nair <ryannairtweaks@gmail.com>
+Name: AudioSnapshotServer2
+Icon: https://img.chariz.cloud/icon/audiosnapshotserver2/icon@3x.png
+Depiction: https://chariz.com/get/audiosnapshotserver2
+
+Package: com.ryannair05.libmitsuha6
+Architecture: iphoneos-arm64e
+Version: 2.2.1
+Maintainer: Ryan Nair <ryannairtweaks@gmail.com>
+Installed-Size: 434
+Depends: com.ryannair05.audiosnapshotserver2 (>= 2.2), firmware (>= 15.0)
+Breaks: com.ryannair05.mitsuha6 (<< 2.2)
+Filename: debs/com.ryannair05.libmitsuha6_2.2.1_iphoneos-arm64e.deb
+Size: 72702
+MD5sum: 67dda285f35b3be5dcdc64d1070bbf96
+SHA1: 0d16825aa32567cfcd0b61194e4dc28e9650aab9
+SHA256: 8b52493f9a5c37936d91555d6829e06cc3581de55da7ec3a83ab587cf6bfec36
+SHA512: c73178079635fe9f95fafc7f12bc5940d9ee3ffcdd0eb4a53fc22fc086a883bdf99ef16c2b3ed28cee09e3507c5a153efa8b1cc058f8170b75e453418acf021c
+Section: 插件
+Description: Mitsuha 6 波形渲染库（依赖包，装 Mitsuha 6 时自动安装，无需单独操作）。
+Tag: compatible_min::ios15.0
+Author: Ryan Nair <ryannairtweaks@gmail.com>
+Name: libmitsuha6
+Icon: https://img.chariz.cloud/icon/libmitsuha6/icon@3x.png
+Depiction: https://chariz.com/get/libmitsuha6
+
+Package: com.ryannair05.mitsuha6
+Architecture: iphoneos-arm64e
+Version: 2.2.3
+Maintainer: Ryan Nair <ryannairtweaks@gmail.com>
+Installed-Size: 1019
+Depends: mobilesubstrate, preferenceloader, com.ryannair05.libmitsuha6 (>= 2.2), firmware (>= 15.0)
+Replaces: io.c0ldra1n.mitsuha, io.ominousness.mitsuhaxi, me.nepeta.mitsuhainfinity, com.ryannair05.mitsuhaforever
+Filename: debs/com.ryannair05.mitsuha6_2.2.3_iphoneos-arm64e.deb
+Size: 120474
+MD5sum: 47134e9315f47be078ff58c5b7c9bae8
+SHA1: 93d001cd5f685205c8ab48281946457b7d36cbdf
+SHA256: d707904f7032867348e8d720912ee3e1871e52bf1c0a30bd6d2a71f93b633db3
+SHA512: 6cb06e82e849c9f6bcd607632e163c17efaa41404c9ca7b4208e6b212f20b493fcf859e883d47d9bfcfaf5273ef31fb2dcc7901c994d571bb154a2708761cb3e
+Section: 插件
+Description: 音乐波形可视化：播放音乐时在锁屏、桌面、控制中心、Apple Music、Spotify 显示随音频律动的波形。样式、颜色、增益、灵敏度可调，设置页已汉化。依赖 libmitsuha6 与 AudioSnapshotServer2，装主包会自动带上。
+Tag: compatible_min::ios15.0
+Author: Ryan Nair <ryannairtweaks@gmail.com>
+Name: Mitsuha 6
+Depiction: https://chariz.com/get/mitsuha6
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-ryannair05-mitsuha6/js.json?v=1
+Icon: https://moerxin.github.io/repo/sileodepiction/com-ryannair05-mitsuha6/icon.png?v=1
+
 Package: com.skypain.ccresprings
 Architecture: iphoneos-arm64e
 Version: 2.0.3
