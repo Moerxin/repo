@@ -1,0 +1,81 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "headerImage": "https://moerxin.github.io/repo/sileodepiction/com-82flex-touchvis/banner.png?v=1",
+ "tintColor": "#5b2ee5",
+ "tabs": [
+  {
+   "tabname": "详情",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "Touch-Viz",
+     "useBoldText": true,
+     "useBottomMargin": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "触摸可视化，让每一次触摸都清晰可见。原版本体，中文高级设置页。",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "功能",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 填充/边框颜色、填充大小、边框宽度、圆角半径\n- 不透明度、动画时长、抬起缩放\n- 追踪、形变、笔刷效果\n- 自定义图片（相册选图）/ Emoji 效果，可自动旋转\n- 仅录屏时显示，带控制中心开关",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "设置页",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionScreenshotsView",
+     "itemCornerRadius": 16,
+     "itemSize": "{270, 255}",
+     "screenshots": [
+      {
+       "url": "https://moerxin.github.io/repo/sileodepiction/com-82flex-touchvis/settings.png?v=1",
+       "accessibilityText": "Touch-Viz 设置页",
+       "fullSizeURL": "https://moerxin.github.io/repo/sileodepiction/com-82flex-touchvis/settings.png?v=1"
+      }
+     ]
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "设置 → Touch-Viz，导航栏右上角注销。",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "版本",
+     "text": "4.3.9"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "作者",
+     "text": "Lessica"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "架构",
+     "text": "iphoneos-arm64e"
+    },
+    {
+     "class": "DepictionSpacerView",
+     "spacing": 8
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Muse 源 · https://moerxin.github.io/repo/",
+     "useSpacing": true
+    }
+   ]
+  }
+ ]
+}

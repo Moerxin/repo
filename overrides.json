@@ -1,150 +1,156 @@
 {
-  "systembox_1.0-3-1_无根.deb": {
-    "name": "systembox",
-    "desc": ""
-  },
-  "pkg:com.niceios.nicehelper-roothide": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-niceios-nicehelper-roothide/js.json?v=3"
-  },
-  "pkg:com.opa334.altlist": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-opa334-altlist/js.json?v=3"
-  },
-  "pkg:com.opa334.ccsupport": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-opa334-ccsupport/js.json?v=3"
-  },
-  "pkg:com.opa334.libsandy": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-opa334-libsandy/js.json?v=3"
-  },
-  "pkg:com.roothide.patchloader": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-roothide-patchloader/js.json?v=3"
-  },
-  "pkg:dev.theos.orion14": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/dev-theos-orion14/js.json?v=3",
-    "icon": "https://img.chariz.cloud/icon/orion-runtime14/icon@3x.png"
-  },
-  "pkg:ellekit": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/ellekit/js.json?v=3",
-    "icon": "https://ellekit.space/logos/logo.png"
-  },
-  "pkg:preferenceloader": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/preferenceloader/js.json?v=3"
-  },
-  "pkg:rootless-compat": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/rootless-compat/js.json?v=3"
-  },
-  "pkg:ws.hbang.alderis": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/ws-hbang-alderis/js.json?v=3",
-    "icon": "https://img.chariz.cloud/icon/alderis/icon@3x.png"
-  },
-  "pkg:com.dao.prefnest": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-dao-prefnest/js.json?v=3",
-    "icon": "https://moerxin.github.io/repo/sileodepiction/com-dao-prefnest/icon.png?v=2"
-  },
-  "pkg:com.dao.sileo": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-dao-sileo/js.json?v=3",
-    "icon": "https://moerxin.github.io/repo/sileodepiction/com-dao-sileo/icon.png?v=2"
-  },
-  "pkg:com.dao.youtubereborn": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-dao-youtubereborn/js.json?v=3",
-    "icon": "https://moerxin.github.io/repo/sileodepiction/com-dao-youtubereborn/icon.png?v=2"
-  },
-  "pkg:cn.octoforce.copyvault": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/cn-octoforce-copyvault/js.json?v=3",
-    "icon": "https://moerxin.github.io/repo/sileodepiction/cn-octoforce-copyvault/icon.png?v=2"
-  },
-  "pkg:cn.octoforce.squidextender": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/cn-octoforce-squidextender/js.json?v=3",
-    "icon": "https://moerxin.github.io/repo/sileodepiction/cn-octoforce-squidextender/icon.png?v=2"
-  },
-  "pkg:com.0xkuj.blockwaupdates": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-0xkuj-blockwaupdates/js.json?v=3"
-  },
-  "pkg:com.axs.keyboardcat": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-axs-keyboardcat/js.json?v=3",
-    "icon": "https://axs66.github.io/pro/icon/keyboardcat.png"
-  },
-  "pkg:com.axs.snapper3tag": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-axs-snapper3tag/js.json?v=3",
-    "icon": "https://axs66.github.io/pro/icon/snapper.png"
-  },
-  "pkg:com.axs.zzfilter": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-axs-zzfilter/js.json?v=3",
-    "icon": "https://axs66.github.io/pro/icon/zzfilter.png"
-  },
-  "pkg:com.iosdump.appdata": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-iosdump-appdata/js.json?v=3",
-    "icon": "https://moerxin.github.io/repo/sileodepiction/com-iosdump-appdata/icon.png?v=2"
-  },
-  "pkg:com.jontelang.snapper3": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-jontelang-snapper3/js.json?v=3",
-    "icon": "https://moerxin.github.io/repo/sileodepiction/com-jontelang-snapper3/icon.png?v=2"
-  },
-  "pkg:com.Axs.floating-view": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-axs-floating-view/js.json?v=3",
-    "icon": "https://moerxin.github.io/repo/sileodepiction/com-axs-floating-view/icon.png?v=2"
-  },
-  "pkg:com.muse.islandglow": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-muse-islandglow/js.json?v=3",
-    "icon": "https://moerxin.github.io/repo/sileodepiction/com-muse-islandglow/icon.png?v=2"
-  },
-  "pkg:com.muse.speedanim": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-muse-speedanim/js.json?v=3",
-    "icon": "https://moerxin.github.io/repo/sileodepiction/com-muse-speedanim/icon.png?v=2"
-  },
-  "pkg:com.oakstheawesome.solo": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-oakstheawesome-solo/js.json?v=3",
-    "icon": "https://moerxin.github.io/repo/sileodepiction/com-oakstheawesome-solo/icon.png?v=2"
-  },
-  "pkg:com.opa334.crane": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-opa334-crane/js.json?v=3",
-    "icon": "https://moerxin.github.io/repo/sileodepiction/com-opa334-crane/icon.png?v=2"
-  },
-  "pkg:com.rain.raincontainer": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-rain-raincontainer/js.json?v=3",
-    "icon": "https://moerxin.github.io/repo/sileodepiction/com-rain-raincontainer/icon.png?v=2"
-  },
-  "pkg:com.skypain.ccresprings": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-skypain-ccresprings/js.json?v=3",
-    "icon": "https://moerxin.github.io/repo/sileodepiction/com-skypain-ccresprings/icon.png?v=2"
-  },
-  "pkg:com.wrp1002.tvlock": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-wrp1002-tvlock/js.json?v=3",
-    "icon": "https://moerxin.github.io/repo/sileodepiction/com-wrp1002-tvlock/icon.png?v=2"
-  },
-  "pkg:com.yourepo.axs.screencore": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-yourepo-axs-screencore/js.json?v=3",
-    "icon": "https://moerxin.github.io/repo/sileodepiction/com-yourepo-axs-screencore/icon.png?v=2"
-  },
-  "pkg:eg.anubistweaks.translux": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/eg-anubistweaks-translux/js.json?v=3",
-    "icon": "https://moerxin.github.io/repo/sileodepiction/eg-anubistweaks-translux/icon.png?v=2"
-  },
-  "pkg:iya.banana.ios27animation": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/iya-banana-ios27animation/js.json?v=3",
-    "icon": "https://moerxin.github.io/repo/sileodepiction/iya-banana-ios27animation/icon.png?v=2"
-  },
-  "pkg:me.lau.atria": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/me-lau-atria/js.json?v=3",
-    "icon": "https://moerxin.github.io/repo/sileodepiction/me-lau-atria/icon.png?v=2"
-  },
-  "pkg:com.johndie.triggr": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-johndie-triggr/js.json?v=3",
-    "icon": "https://moerxin.github.io/repo/sileodepiction/com-johndie-triggr/icon.png?v=2"
-  },
-  "pkg:wiki.qaq.umbra.patcher": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/wiki-qaq-umbra-patcher/js.json?v=3",
-    "icon": "https://moerxin.github.io/repo/sileodepiction/wiki-qaq-umbra-patcher/icon.png?v=2"
-  },
-  "pkg:wiki.qaq.umbra": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/wiki-qaq-umbra/js.json?v=3",
-    "icon": "https://moerxin.github.io/repo/sileodepiction/wiki-qaq-umbra/icon.png?v=2"
-  },
-  "pkg:com.muse.ccpower": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-muse-ccpower/js.json?v=3",
-    "icon": "https://moerxin.github.io/repo/sileodepiction/com-muse-ccpower/icon.png?v=2"
-  },
-  "pkg:com.niceios.nicebarx17-roothide": {
-    "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-niceios-nicebarx17-roothide/js.json?v=3",
-    "icon": "https://moerxin.github.io/repo/sileodepiction/com-niceios-nicebarx17-roothide/icon.png?v=2"
-  }
+ "systembox_1.0-3-1_无根.deb": {
+  "name": "systembox",
+  "desc": ""
+ },
+ "pkg:com.niceios.nicehelper-roothide": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-niceios-nicehelper-roothide/js.json?v=3"
+ },
+ "pkg:com.opa334.altlist": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-opa334-altlist/js.json?v=3"
+ },
+ "pkg:com.opa334.ccsupport": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-opa334-ccsupport/js.json?v=3"
+ },
+ "pkg:com.opa334.libsandy": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-opa334-libsandy/js.json?v=3"
+ },
+ "pkg:com.roothide.patchloader": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-roothide-patchloader/js.json?v=3"
+ },
+ "pkg:dev.theos.orion14": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/dev-theos-orion14/js.json?v=3",
+  "icon": "https://img.chariz.cloud/icon/orion-runtime14/icon@3x.png"
+ },
+ "pkg:ellekit": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/ellekit/js.json?v=3",
+  "icon": "https://ellekit.space/logos/logo.png"
+ },
+ "pkg:preferenceloader": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/preferenceloader/js.json?v=3"
+ },
+ "pkg:rootless-compat": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/rootless-compat/js.json?v=3"
+ },
+ "pkg:ws.hbang.alderis": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/ws-hbang-alderis/js.json?v=3",
+  "icon": "https://img.chariz.cloud/icon/alderis/icon@3x.png"
+ },
+ "pkg:com.dao.prefnest": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-dao-prefnest/js.json?v=3",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/com-dao-prefnest/icon.png?v=2"
+ },
+ "pkg:com.dao.sileo": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-dao-sileo/js.json?v=3",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/com-dao-sileo/icon.png?v=2"
+ },
+ "pkg:com.dao.youtubereborn": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-dao-youtubereborn/js.json?v=3",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/com-dao-youtubereborn/icon.png?v=2"
+ },
+ "pkg:cn.octoforce.copyvault": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/cn-octoforce-copyvault/js.json?v=3",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/cn-octoforce-copyvault/icon.png?v=2"
+ },
+ "pkg:cn.octoforce.squidextender": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/cn-octoforce-squidextender/js.json?v=3",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/cn-octoforce-squidextender/icon.png?v=2"
+ },
+ "pkg:com.0xkuj.blockwaupdates": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-0xkuj-blockwaupdates/js.json?v=3"
+ },
+ "pkg:com.axs.keyboardcat": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-axs-keyboardcat/js.json?v=3",
+  "icon": "https://axs66.github.io/pro/icon/keyboardcat.png"
+ },
+ "pkg:com.axs.snapper3tag": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-axs-snapper3tag/js.json?v=3",
+  "icon": "https://axs66.github.io/pro/icon/snapper.png"
+ },
+ "pkg:com.axs.zzfilter": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-axs-zzfilter/js.json?v=3",
+  "icon": "https://axs66.github.io/pro/icon/zzfilter.png"
+ },
+ "pkg:com.iosdump.appdata": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-iosdump-appdata/js.json?v=3",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/com-iosdump-appdata/icon.png?v=2"
+ },
+ "pkg:com.jontelang.snapper3": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-jontelang-snapper3/js.json?v=3",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/com-jontelang-snapper3/icon.png?v=2"
+ },
+ "pkg:com.Axs.floating-view": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-axs-floating-view/js.json?v=3",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/com-axs-floating-view/icon.png?v=2"
+ },
+ "pkg:com.muse.islandglow": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-muse-islandglow/js.json?v=3",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/com-muse-islandglow/icon.png?v=2"
+ },
+ "pkg:com.muse.speedanim": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-muse-speedanim/js.json?v=3",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/com-muse-speedanim/icon.png?v=2"
+ },
+ "pkg:com.oakstheawesome.solo": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-oakstheawesome-solo/js.json?v=3",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/com-oakstheawesome-solo/icon.png?v=2"
+ },
+ "pkg:com.opa334.crane": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-opa334-crane/js.json?v=3",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/com-opa334-crane/icon.png?v=2"
+ },
+ "pkg:com.rain.raincontainer": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-rain-raincontainer/js.json?v=3",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/com-rain-raincontainer/icon.png?v=2"
+ },
+ "pkg:com.skypain.ccresprings": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-skypain-ccresprings/js.json?v=3",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/com-skypain-ccresprings/icon.png?v=2"
+ },
+ "pkg:com.wrp1002.tvlock": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-wrp1002-tvlock/js.json?v=3",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/com-wrp1002-tvlock/icon.png?v=2"
+ },
+ "pkg:com.yourepo.axs.screencore": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-yourepo-axs-screencore/js.json?v=3",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/com-yourepo-axs-screencore/icon.png?v=2"
+ },
+ "pkg:eg.anubistweaks.translux": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/eg-anubistweaks-translux/js.json?v=3",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/eg-anubistweaks-translux/icon.png?v=2"
+ },
+ "pkg:iya.banana.ios27animation": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/iya-banana-ios27animation/js.json?v=3",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/iya-banana-ios27animation/icon.png?v=2"
+ },
+ "pkg:me.lau.atria": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/me-lau-atria/js.json?v=3",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/me-lau-atria/icon.png?v=2"
+ },
+ "pkg:com.johndie.triggr": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-johndie-triggr/js.json?v=3",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/com-johndie-triggr/icon.png?v=2"
+ },
+ "pkg:wiki.qaq.umbra.patcher": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/wiki-qaq-umbra-patcher/js.json?v=3",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/wiki-qaq-umbra-patcher/icon.png?v=2"
+ },
+ "pkg:wiki.qaq.umbra": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/wiki-qaq-umbra/js.json?v=3",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/wiki-qaq-umbra/icon.png?v=2"
+ },
+ "pkg:com.muse.ccpower": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-muse-ccpower/js.json?v=3",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/com-muse-ccpower/icon.png?v=2"
+ },
+ "pkg:com.niceios.nicebarx17-roothide": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-niceios-nicebarx17-roothide/js.json?v=3",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/com-niceios-nicebarx17-roothide/icon.png?v=2"
+ },
+ "pkg:com.82flex.touchvis": {
+  "name": "Touch-Viz",
+  "desc": "触摸可视化，让每一次触摸都清晰可见。填充/边框颜色、大小、圆角、不透明度、动画时长、抬起缩放可调，支持追踪、形变、笔刷与自定义图片/Emoji 效果，可仅录屏时显示，带控制中心开关。",
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-82flex-touchvis/js.json?v=1",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/com-82flex-touchvis/icon.png?v=1"
+ }
 }
