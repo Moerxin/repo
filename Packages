@@ -497,18 +497,18 @@ Icon: https://moerxin.github.io/repo/sileodepiction/com-axs-floating-view/icon.p
 
 Package: com.muse.ccpower
 Architecture: iphoneos-arm64e
-Version: 1.0.20
+Version: 2.0.0
 Maintainer: Muse
 Installed-Size: 280
 Depends: mobilesubstrate, com.opa334.ccsupport (>= 1.3), firmware (>= 15.0)
 Conflicts: com.nan.ccpower, netskao.ccpower, netskao.ccpower-rootless
 Replaces: com.nan.ccpower, netskao.ccpower, netskao.ccpower-rootless
-Filename: debs/com.muse.ccpower_1.0.20_iphoneos-arm64e.deb
-Size: 28290
-MD5sum: 584f747c7e5759959737da4d15f8c026
-SHA1: 6753aeb2c6f5414b5cec71ff179ba269a4fd4f7e
-SHA256: b29e726c4ff7af99d304d517f876255aad19a17d19eff8ed5e5860789a855e56
-SHA512: 06a9d1e71dd5d51a8f8fd6452eeea53224be68b25a0356a2b7b0e73316b2527108dac78975536eaf9bf34083df2be0af33989596dccb4438b2cfc85d25554040
+Filename: debs/com.muse.ccpower_2.0.0_iphoneos-arm64e.deb
+Size: 30790
+MD5sum: 6422aa0568cfd41ec41467844551c5d9
+SHA1: e1007599d70d71b1625a7c9d7cec2d20a511e074
+SHA256: a2d42d9103add3f91108e22fb766920890b2ff72cfe4ff6b334566c33e5dbf85
+SHA512: 79677d6b751e62ae96d49e6c4c49ec757c24e03f7c4391a3657fffe7ddbe00eb8aadbe6e5de95e6a76f8a1245283afdfe42340c2909ddd511a2658717085f7f7
 Section: 插件
 Description: 控制中心电源菜单（复刻 Netskao 原版）：点按弹菜单，电池健康度/运行时间/存储/内存信息，注销、重启、软重启、安全模式、关机、刷新图标、重启用户空间。设置在 设置→控制中心→CCPower。Muse 编译
 Name: CCPower
@@ -537,16 +537,16 @@ Icon: https://moerxin.github.io/repo/sileodepiction/com-muse-islandglow/icon.png
 
 Package: com.muse.speedanim
 Architecture: iphoneos-arm64e
-Version: 1.5.0
+Version: 1.5.2
 Maintainer: Muse
 Installed-Size: 360
 Depends: mobilesubstrate, preferenceloader, firmware (>= 17.0)
-Filename: debs/com.muse.speedanim_1.5.0_iphoneos-arm64e.deb
-Size: 202790
-MD5sum: 6c774ab2d4bcab7e867bca7480e04066
-SHA1: 7ab03133cf3f55824dea91322e7ed04b08860a3e
-SHA256: 88c517a74d85d5ffca12f5ec7c5f3c0a6c0c4bff8d4ab5e9cc46916c900ed35b
-SHA512: a302b0ceac86f29fa8c99ade88dc013a1aa41050a2dd1517a23cf0dd83fe0bc37b1708bdae5a5ca5e7e7d17f70bec633b8f5d946a77a4d5b02c9e8eed6370ca1
+Filename: debs/com.muse.speedanim_1.5.2_iphoneos-arm64e.deb
+Size: 204212
+MD5sum: e4f8f963e6d74f9a6a84975539d626f8
+SHA1: 975a2e93cf953d9289479afc70c5e3806463baeb
+SHA256: 2afae656797eb706577b59a04029e8d1350989ea4ec77f8004e8380145dd2dd4
+SHA512: d8233c6edbe5c9259485f24f16d382637ffbd540f743bf8db292e9aaed17651383cf089e1cb5257d2e25c7da4fe65310a4baf879e4045a370eacf2d36c98b24c
 Section: 插件
 Description: 系统动画加速，程序/应用内/文件夹/屏幕分组调节。Ai制作有问题自己研究
 Name: 动画加速
@@ -637,16 +637,16 @@ Icon: https://moerxin.github.io/repo/sileodepiction/com-rain-raincontainer/icon.
 
 Package: com.skypain.ccresprings
 Architecture: iphoneos-arm64e
-Version: 2.0.1
+Version: 2.0.3
 Maintainer: Mr.Zhang
 Depends: com.opa334.ccsupport
 Conflicts: com.skypain.ccrespring
-Filename: debs/com.skypain.ccresprings_2.0.1_iphoneos-arm64e.deb
-Size: 13364
-MD5sum: 81dbf753a51e81302f7ee22028466654
-SHA1: 88c7a3c9aaec7737d5e71dfbc54b24da4e5172df
-SHA256: 67e971745c763fa08aebb1dc9525196048cfd123abc4351d9412127793e6ef79
-SHA512: eecb50e58ec723d4f1f8fb0452af6b79986d6735c5be40a305502a0e5c12c2d046bd1c7e4fc142c537ca8a4679fb348c3887a352c2fd4f89b8e0696a7547ce7f
+Filename: debs/com.skypain.ccresprings_2.0.3_iphoneos-arm64e.deb
+Size: 13762
+MD5sum: 9e500e10487fda32ad540c639294d81d
+SHA1: e9208ae0c4edde57fe83b25211b0647a210e15bf
+SHA256: 1e759a3dbf8f79080bcc5fe88f1683976c91234ec75cef6b3974ad9ce1ff3aa6
+SHA512: 500d596c3a329c9ef745616d79453bd040d0e72fc40617a41c26471e26926801d0ca964ddfacb74efecda683633135bbce8eb599c329691913b6fe526de87a52
 Section: 插件
 Description: 控制中心注销模块
  * 单击注销

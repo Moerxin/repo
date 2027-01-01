@@ -222,12 +222,12 @@
     "width": 87
   },
   "com.muse.ccpower": {
-    "deb": "com.muse.ccpower_1.0.20_iphoneos-arm64e.deb",
+    "deb": "com.muse.ccpower_2.0.0_iphoneos-arm64e.deb",
     "height": 58,
     "size": 2863,
     "source": "./Library/ControlCenter/CCSupport_Providers/CCPower.bundle/SettingsIcon@2x.png",
     "url": "https://moerxin.github.io/repo/sileodepiction/com-muse-ccpower/icon.png",
-    "version": "1.0.20",
+    "version": "2.0.0",
     "width": 58
   },
   "com.muse.islandglow": {
@@ -240,12 +240,12 @@
     "width": 87
   },
   "com.muse.speedanim": {
-    "deb": "com.muse.speedanim_1.5.0_iphoneos-arm64e.deb",
+    "deb": "com.muse.speedanim_1.5.2_iphoneos-arm64e.deb",
     "height": 87,
     "size": 13902,
     "source": "./Library/PreferenceBundles/SpeedAnimPrefs.bundle/icon@3x.png",
     "url": "https://moerxin.github.io/repo/sileodepiction/com-muse-speedanim/icon.png",
-    "version": "1.5.0",
+    "version": "1.5.2",
     "width": 87
   },
   "com.niceios.nicebarx17-roothide": {
@@ -285,12 +285,12 @@
     "width": 87
   },
   "com.skypain.ccresprings": {
-    "deb": "com.skypain.ccresprings_2.0.1_iphoneos-arm64e.deb",
+    "deb": "com.skypain.ccresprings_2.0.3_iphoneos-arm64e.deb",
     "height": 150,
     "size": 6199,
     "source": "./Library/ControlCenter/Bundles/CCRespring.bundle/SettingsIcon@2x.png",
     "url": "https://moerxin.github.io/repo/sileodepiction/com-skypain-ccresprings/icon.png",
-    "version": "2.0.1",
+    "version": "2.0.3",
     "width": 150
   },
   "com.wrp1002.tvlock": {
