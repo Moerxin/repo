@@ -322,6 +322,25 @@ Sponsor: thebigboss.org <http://thebigboss.org>
 dev: 0xkuj
 SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-0xkuj-blockwaupdates/js.json?v=3
 
+Package: com.82flex.touchvis
+Architecture: iphoneos-arm64e
+Version: 4.3.9
+Maintainer: Lessica <82flex@gmail.com>
+Installed-Size: 3532
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Filename: debs/com.82flex.touchvis_4.3.9_iphoneos-arm64e.deb
+Size: 352242
+MD5sum: 64a58c0987656646f0fb628d347a5040
+SHA1: 730658065873faba24e5e7c3757637e848ad1c56
+SHA256: 1d4bb957ab104a9d3801baeb60ed232f586514a63b0d7cda2a0ed10c665afadb
+SHA512: c98e6e65a994a60cb2d0b8bdc4dc176d93ddb2946c54bd1ca7fa832350db9b23938d8bda60b406d784b4509d27c19291b82797b7f33d750239cb0855515f9311
+Section: 插件
+Description: 触摸可视化，让每一次触摸都清晰可见。填充/边框颜色、大小、圆角、不透明度、动画时长、抬起缩放可调，支持追踪、形变、笔刷与自定义图片/Emoji 效果，可仅录屏时显示，带控制中心开关。
+Name: Touch-Viz
+Author: Lessica <82flex@gmail.com>
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-82flex-touchvis/js.json?v=1
+Icon: https://moerxin.github.io/repo/sileodepiction/com-82flex-touchvis/icon.png?v=1
+
 Package: com.axs.keyboardcat
 Architecture: iphoneos-arm64e
 Version: 5.2.0-19

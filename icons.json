@@ -140,6 +140,15 @@
     "version": "3.7.4",
     "width": 87
   },
+  "com.82flex.touchvis": {
+    "deb": "com.82flex.touchvis_4.3.9_iphoneos-arm64e.deb",
+    "height": 87,
+    "size": 16324,
+    "source": "./Library/PreferenceBundles/TVZPrefs.bundle/icon@3x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/com-82flex-touchvis/icon.png",
+    "version": "4.3.9",
+    "width": 87
+  },
   "com.Axs.floating-view": {
     "deb": "com.mo.floating-view_1.6.0-6_iphoneos-arm64e.deb",
     "height": 87,
