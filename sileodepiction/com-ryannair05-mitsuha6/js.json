@@ -1,0 +1,60 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "headerImage": "https://moerxin.github.io/repo/sileodepiction/com-ryannair05-mitsuha6/banner.png?v=1",
+ "tintColor": "#4a2ee5",
+ "tabs": [
+  {
+   "tabname": "详情",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "Mitsuha 6",
+     "useBoldText": true,
+     "useBottomMargin": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "音乐波形可视化：播放音乐时，锁屏、桌面、控制中心、Apple Music、Spotify 界面显示随音频律动的波形。原版适配 roothide，设置页已汉化。",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "功能",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 五种波形样式（波/柱/线/点/Siri）\n- 颜色：专辑图取色 / Siri 颜色 / 自选颜色\n- 增益、灵敏度、高度、位置、透明度可调\n- 主屏幕、锁屏、锁屏播放器、控制中心分别开关",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "安装",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "直接装 Mitsuha 6 主包即可，依赖 libmitsuha6 与 AudioSnapshotServer2 会自动一起安装。装完注销，在 设置 → Mitsuha 6 里开启并调整。",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "版本",
+     "text": "2.2.3"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "作者",
+     "text": "Ryan Nair"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "系统",
+     "text": "iOS 15.0+ / roothide"
+    }
+   ]
+  }
+ ]
+}

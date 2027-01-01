@@ -152,5 +152,19 @@
   "desc": "触摸可视化，让每一次触摸都清晰可见。填充/边框颜色、大小、圆角、不透明度、动画时长、抬起缩放可调，支持追踪、形变、笔刷与自定义图片/Emoji 效果，可仅录屏时显示，带控制中心开关。",
   "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-82flex-touchvis/js.json?v=1",
   "icon": "https://moerxin.github.io/repo/sileodepiction/com-82flex-touchvis/icon.png?v=1"
+ },
+ "pkg:com.ryannair05.mitsuha6": {
+  "name": "Mitsuha 6",
+  "desc": "音乐波形可视化：播放音乐时在锁屏、桌面、控制中心、Apple Music、Spotify 显示随音频律动的波形。样式、颜色、增益、灵敏度可调，设置页已汉化。依赖 libmitsuha6 与 AudioSnapshotServer2，装主包会自动带上。",
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-ryannair05-mitsuha6/js.json?v=1",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/com-ryannair05-mitsuha6/icon.png?v=1"
+ },
+ "pkg:com.ryannair05.libmitsuha6": {
+  "name": "libmitsuha6",
+  "desc": "Mitsuha 6 波形渲染库（依赖包，装 Mitsuha 6 时自动安装，无需单独操作）。"
+ },
+ "pkg:com.ryannair05.audiosnapshotserver2": {
+  "name": "AudioSnapshotServer2",
+  "desc": "Mitsuha 6 音频采样服务（依赖包，装 Mitsuha 6 时自动安装，无需单独操作）。"
  }
 }
