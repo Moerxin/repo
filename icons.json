@@ -241,13 +241,22 @@
     "version": "2.0.0",
     "width": 58
   },
+  "com.muse.edgepanel": {
+    "deb": "com.muse.edgepanel_1.2.9_iphoneos-arm64e.deb",
+    "height": 87,
+    "size": 3647,
+    "source": "./Library/PreferenceBundles/EdgePanelPrefs.bundle/icon@3x.png",
+    "url": "https://moerxin.github.io/repo/sileodepiction/com-muse-edgepanel/icon.png",
+    "version": "1.2.9",
+    "width": 87
+  },
   "com.muse.islandglow": {
-    "deb": "com.muse.islandglow_1.0.70_iphoneos-arm64e.deb",
+    "deb": "com.muse.islandglow_1.0.76_iphoneos-arm64e.deb",
     "height": 87,
     "size": 3635,
     "source": "./Library/PreferenceBundles/IslandGlowPrefs.bundle/icon@3x.png",
     "url": "https://moerxin.github.io/repo/sileodepiction/com-muse-islandglow/icon.png",
-    "version": "1.0.70",
+    "version": "1.0.76",
     "width": 87
   },
   "com.muse.speedanim": {

@@ -535,23 +535,41 @@ Author: Netskao
 SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-muse-ccpower/js.json?v=3
 Icon: https://moerxin.github.io/repo/sileodepiction/com-muse-ccpower/icon.png?v=2
 
+Package: com.muse.edgepanel
+Architecture: iphoneos-arm64e
+Version: 1.2.9
+Maintainer: Muse
+Installed-Size: 300
+Depends: mobilesubstrate, preferenceloader, firmware (>= 17.0)
+Filename: debs/com.muse.edgepanel_1.2.9_iphoneos-arm64e.deb
+Size: 81174
+MD5sum: 0960c6cae76e7e0074e5054c0a1359db
+SHA1: d1166cced086b2ac4fbc742b8853fd01cff566c6
+SHA256: 8717bc3a0ec296b2b0fc66a8df2f803a01ee239618e566affc58a5cf267c2af8
+SHA512: b2295e2b377e62ec08ee11538b51feeeb4b0433f9844e2e62ae16b2d33db998cc69ebb84bfe1d7d87edd68ef17a6fd40b43f28815354a154016c3a6e999f6c2c
+Section: 插件
+Description: 屏幕边缘滑出快捷面板：常用App、快捷开关、媒体控制。Ai制作有问题自己研究
+Name: 边缘面板
+Author: Muse
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-muse-edgepanel/js.json?v=1
+Icon: https://moerxin.github.io/repo/sileodepiction/com-muse-edgepanel/icon.png?v=1
+
 Package: com.muse.islandglow
 Architecture: iphoneos-arm64e
-Version: 1.0.70
+Version: 1.0.76
 Maintainer: Muse
-Installed-Size: 572
 Depends: mobilesubstrate, preferenceloader, firmware (>= 17.0)
-Filename: debs/com.muse.islandglow_1.0.70_iphoneos-arm64e.deb
-Size: 59206
-MD5sum: aa56b107612a867b916e7b45ea98ffe2
-SHA1: 8ea9333995af3a283ceb30603a3b9f5ec9f77fd0
-SHA256: 64a4381fe1d58cc35efcf0e6a86f6f90b44b5cf329545315f1855756f2056b74
-SHA512: 233d3ff641bad05a58913154a433801f2b0b973821d6e449d18f02072da501e44bb0625e2aa43ed7c1f2c5d70b95fc6f525fddba9d21a4e4946c5c132fb38c84
+Filename: debs/com.muse.islandglow_1.0.76_iphoneos-arm64e.deb
+Size: 61504
+MD5sum: 6778f0da6e8a9154cd8ffb3ea62d5e9b
+SHA1: 090805a94e6cd3309f8a5bf85ef4e91d4e33574d
+SHA256: 9ef18244bbc123d00076c54fc38fd20fa030f70d16d00d7a10328affef346325
+SHA512: 8ee6dfc3693f5154496da49b36be37e0ab924de9294ae788bee30116f1b595c360b16a481ef57c5c64cdeed41e1398c72b248d76e4af1d9f1f4a7f56ec44bf58
 Section: 插件
 Description: 灵动岛发光描边，单色和流光溢彩，带光晕扩散调节。15PM专用，Ai制作有问题自己研究
 Name: 呼吸岛
 Author: Muse
-SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-muse-islandglow/js.json?v=3
+SileoDepiction: https://moerxin.github.io/repo/sileodepiction/com-muse-islandglow/js.json?v=4
 Icon: https://moerxin.github.io/repo/sileodepiction/com-muse-islandglow/icon.png?v=2
 
 Package: com.muse.speedanim
