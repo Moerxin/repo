@@ -1,0 +1,63 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "tintColor": "#8a5cff",
+ "tabs": [
+  {
+   "tabname": "详情",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "边缘面板",
+     "useBoldText": true,
+     "useBottomMargin": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "屏幕边缘滑出快捷面板：常用 App、快捷开关、媒体控制，桌面、App 内、锁屏都能呼出。",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "功能",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- 系统边缘手势呼出，把手贴边收回一半\n- 呼出范围、把手宽度/高度/位置可调\n- 面板宽度/高度、圆角、背景模糊、自定义背景图\n- 快捷方式：手电筒、截图、锁屏、注销、控制中心、录屏，可排序\n- 常用 App 自选，媒体控制显示歌名",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "设置 → 边缘面板，右上角注销生效。",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "版本",
+     "text": "1.2.9"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "作者",
+     "text": "Muse"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "架构",
+     "text": "iphoneos-arm64e"
+    },
+    {
+     "class": "DepictionSpacerView",
+     "spacing": 8
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Muse 源 · https://moerxin.github.io/repo/",
+     "useSpacing": true
+    }
+   ]
+  }
+ ]
+}

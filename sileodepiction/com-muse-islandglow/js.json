@@ -1,7 +1,7 @@
 {
  "minVersion": "0.1",
  "class": "DepictionTabView",
- "headerImage": "https://moerxin.github.io/repo/sileodepiction/com-muse-islandglow/banner.png?v=3",
+ "headerImage": "https://moerxin.github.io/repo/sileodepiction/com-muse-islandglow/banner.png?v=4",
  "tintColor": "#7c5cff",
  "tabs": [
   {
@@ -40,9 +40,9 @@
      "itemSize": "{270, 360}",
      "screenshots": [
       {
-       "url": "https://moerxin.github.io/repo/sileodepiction/com-muse-islandglow/settings.png?v=3",
+       "url": "https://moerxin.github.io/repo/sileodepiction/com-muse-islandglow/settings.png?v=4",
        "accessibilityText": "呼吸岛 设置页",
-       "fullSizeURL": "https://moerxin.github.io/repo/sileodepiction/com-muse-islandglow/settings.png?v=3"
+       "fullSizeURL": "https://moerxin.github.io/repo/sileodepiction/com-muse-islandglow/settings.png?v=4"
       }
      ]
     },
@@ -54,7 +54,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "版本",
-     "text": "1.0.70"
+     "text": "1.0.76"
     },
     {
      "class": "DepictionTableTextView",

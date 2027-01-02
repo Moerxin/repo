@@ -84,7 +84,7 @@
   "icon": "https://moerxin.github.io/repo/sileodepiction/com-axs-floating-view/icon.png?v=2"
  },
  "pkg:com.muse.islandglow": {
-  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-muse-islandglow/js.json?v=3",
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-muse-islandglow/js.json?v=4",
   "icon": "https://moerxin.github.io/repo/sileodepiction/com-muse-islandglow/icon.png?v=2"
  },
  "pkg:com.muse.speedanim": {
@@ -166,5 +166,9 @@
  "pkg:com.ryannair05.audiosnapshotserver2": {
   "name": "AudioSnapshotServer2",
   "desc": "Mitsuha 6 音频采样服务（依赖包，装 Mitsuha 6 时自动安装，无需单独操作）。"
+ },
+ "pkg:com.muse.edgepanel": {
+  "sileodepiction": "https://moerxin.github.io/repo/sileodepiction/com-muse-edgepanel/js.json?v=1",
+  "icon": "https://moerxin.github.io/repo/sileodepiction/com-muse-edgepanel/icon.png?v=1"
  }
 }
